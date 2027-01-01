@@ -65,7 +65,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T13:51:58+09:00",
+          "collected_at": "2027-01-01T14:23:34+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -128,7 +128,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T13:51:58+09:00",
+          "collected_at": "2027-01-01T14:23:34+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -161,7 +161,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T13:51:58+09:00",
+          "collected_at": "2027-01-01T14:23:34+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -237,7 +237,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T13:51:58+09:00",
+          "collected_at": "2027-01-01T14:23:34+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -264,7 +264,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T13:51:58+09:00",
+          "collected_at": "2027-01-01T14:23:34+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -363,7 +363,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T13:51:58+09:00",
+          "collected_at": "2027-01-01T14:23:34+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -456,7 +456,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T13:51:58+09:00",
+          "collected_at": "2027-01-01T14:23:34+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -861,7 +861,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T13:51:58+09:00",
+          "collected_at": "2027-01-01T14:23:34+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -951,7 +951,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T13:51:58+09:00",
+          "collected_at": "2027-01-01T14:23:34+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -984,7 +984,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T13:51:58+09:00",
+          "collected_at": "2027-01-01T14:23:34+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -1130,7 +1130,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T13:52:07+09:00",
+          "collected_at": "2027-01-01T14:23:43+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -1224,7 +1224,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:52:07+09:00",
+          "collected_at": "2027-01-01T14:23:43+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -1652,7 +1652,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:52:07+09:00",
+          "collected_at": "2027-01-01T14:23:43+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -1727,7 +1727,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T13:52:07+09:00",
+          "collected_at": "2027-01-01T14:23:43+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -1735,7 +1735,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:52:07+09:00",
+          "collected_at": "2027-01-01T14:23:43+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -1780,10 +1780,18 @@
               "4": 6,
               "5": 4,
               "6": 2
+            },
+            "ability": {
+              "1": 2,
+              "2": 5,
+              "3": 3,
+              "4": 4,
+              "5": 6,
+              "6": 1
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T13:52:07+09:00",
+          "collected_at": "2027-01-01T14:23:43+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -1802,6 +1810,39 @@
           "collected_at": "2027-01-01T13:34:23+09:00",
           "phase": "morning",
           "detail": "元データ未取得"
+        },
+        "ability": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 48.0,
+              "previous_index": 46.0
+            },
+            "2": {
+              "index": 36.0,
+              "previous_index": 34.0
+            },
+            "3": {
+              "index": 44.0,
+              "previous_index": 45.0
+            },
+            "4": {
+              "index": 43.0,
+              "previous_index": 45.0
+            },
+            "5": {
+              "index": 31.0,
+              "previous_index": 0.0
+            },
+            "6": {
+              "index": 49.0,
+              "previous_index": 49.0
+            }
+          },
+          "source": "https://www.boatrace.jp/static_extra/pc_static/download/data/kibetsu/fan2610.lzh",
+          "collected_at": "2027-01-01T14:23:43+09:00",
+          "phase": "morning",
+          "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
         }
       },
       "attempts": [
@@ -1844,6 +1885,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:23:43+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "partial",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -1869,7 +1930,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5385
+      "missing_rate": 0.525
     },
     "2": {
       "fields": {
@@ -1932,7 +1993,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T13:52:19+09:00",
+          "collected_at": "2027-01-01T14:23:55+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -1995,7 +2056,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T13:52:19+09:00",
+          "collected_at": "2027-01-01T14:23:55+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -2028,7 +2089,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T13:52:19+09:00",
+          "collected_at": "2027-01-01T14:23:55+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -2104,7 +2165,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T13:52:19+09:00",
+          "collected_at": "2027-01-01T14:23:55+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -2131,7 +2192,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T13:52:19+09:00",
+          "collected_at": "2027-01-01T14:23:55+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -2230,7 +2291,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T13:52:19+09:00",
+          "collected_at": "2027-01-01T14:23:55+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -2323,7 +2384,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T13:52:19+09:00",
+          "collected_at": "2027-01-01T14:23:55+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -2734,7 +2795,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T13:52:19+09:00",
+          "collected_at": "2027-01-01T14:23:55+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -2824,7 +2885,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T13:52:19+09:00",
+          "collected_at": "2027-01-01T14:23:55+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -2857,7 +2918,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T13:52:19+09:00",
+          "collected_at": "2027-01-01T14:23:55+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -3003,7 +3064,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T13:52:27+09:00",
+          "collected_at": "2027-01-01T14:24:02+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -3097,7 +3158,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:52:27+09:00",
+          "collected_at": "2027-01-01T14:24:02+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -3579,7 +3640,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:52:28+09:00",
+          "collected_at": "2027-01-01T14:24:02+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -3654,7 +3715,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T13:52:28+09:00",
+          "collected_at": "2027-01-01T14:24:02+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -3662,7 +3723,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:52:28+09:00",
+          "collected_at": "2027-01-01T14:24:02+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -3708,10 +3769,18 @@
               "4": 3,
               "5": 6,
               "6": 1
+            },
+            "ability": {
+              "1": 4,
+              "2": 4,
+              "3": 4,
+              "4": 2,
+              "5": 3,
+              "6": 1
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T13:52:28+09:00",
+          "collected_at": "2027-01-01T14:24:02+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -3730,6 +3799,39 @@
           "collected_at": "2027-01-01T13:34:40+09:00",
           "phase": "morning",
           "detail": "元データ未取得"
+        },
+        "ability": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 44.0,
+              "previous_index": 48.0
+            },
+            "2": {
+              "index": 44.0,
+              "previous_index": 40.0
+            },
+            "3": {
+              "index": 44.0,
+              "previous_index": 42.0
+            },
+            "4": {
+              "index": 49.0,
+              "previous_index": 52.0
+            },
+            "5": {
+              "index": 46.0,
+              "previous_index": 45.0
+            },
+            "6": {
+              "index": 52.0,
+              "previous_index": 54.0
+            }
+          },
+          "source": "https://www.boatrace.jp/static_extra/pc_static/download/data/kibetsu/fan2610.lzh",
+          "collected_at": "2027-01-01T14:24:02+09:00",
+          "phase": "morning",
+          "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
         }
       },
       "attempts": [
@@ -3772,6 +3874,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:24:02+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -3796,7 +3918,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5128
+      "missing_rate": 0.5
     },
     "3": {
       "fields": {
@@ -3859,7 +3981,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T13:52:39+09:00",
+          "collected_at": "2027-01-01T14:24:14+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -3922,7 +4044,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T13:52:39+09:00",
+          "collected_at": "2027-01-01T14:24:14+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -3955,7 +4077,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T13:52:39+09:00",
+          "collected_at": "2027-01-01T14:24:14+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -4038,7 +4160,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T13:52:39+09:00",
+          "collected_at": "2027-01-01T14:24:14+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -4065,7 +4187,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T13:52:39+09:00",
+          "collected_at": "2027-01-01T14:24:14+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -4164,7 +4286,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T13:52:39+09:00",
+          "collected_at": "2027-01-01T14:24:14+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -4257,7 +4379,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T13:52:39+09:00",
+          "collected_at": "2027-01-01T14:24:14+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -4668,7 +4790,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T13:52:39+09:00",
+          "collected_at": "2027-01-01T14:24:14+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -4758,7 +4880,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T13:52:39+09:00",
+          "collected_at": "2027-01-01T14:24:14+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -4791,7 +4913,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T13:52:39+09:00",
+          "collected_at": "2027-01-01T14:24:14+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -4937,7 +5059,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T13:52:47+09:00",
+          "collected_at": "2027-01-01T14:24:22+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -5031,7 +5153,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:52:47+09:00",
+          "collected_at": "2027-01-01T14:24:22+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -5505,7 +5627,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:52:47+09:00",
+          "collected_at": "2027-01-01T14:24:22+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -5580,7 +5702,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T13:52:47+09:00",
+          "collected_at": "2027-01-01T14:24:22+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -5588,7 +5710,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:52:47+09:00",
+          "collected_at": "2027-01-01T14:24:22+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -5634,10 +5756,18 @@
               "4": 5,
               "5": 5,
               "6": 3
+            },
+            "ability": {
+              "1": 3,
+              "2": 6,
+              "3": 4,
+              "4": 5,
+              "5": 2,
+              "6": 1
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T13:52:47+09:00",
+          "collected_at": "2027-01-01T14:24:22+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -5656,6 +5786,39 @@
           "collected_at": "2027-01-01T13:34:59+09:00",
           "phase": "morning",
           "detail": "元データ未取得"
+        },
+        "ability": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 49.0,
+              "previous_index": 47.0
+            },
+            "2": {
+              "index": 44.0,
+              "previous_index": 44.0
+            },
+            "3": {
+              "index": 47.0,
+              "previous_index": 50.0
+            },
+            "4": {
+              "index": 45.0,
+              "previous_index": 44.0
+            },
+            "5": {
+              "index": 51.0,
+              "previous_index": 52.0
+            },
+            "6": {
+              "index": 69.0,
+              "previous_index": 72.0
+            }
+          },
+          "source": "https://www.boatrace.jp/static_extra/pc_static/download/data/kibetsu/fan2610.lzh",
+          "collected_at": "2027-01-01T14:24:22+09:00",
+          "phase": "morning",
+          "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
         }
       },
       "attempts": [
@@ -5698,6 +5861,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:24:22+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -5722,7 +5905,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5128
+      "missing_rate": 0.5
     },
     "4": {
       "fields": {
@@ -5785,7 +5968,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T13:52:58+09:00",
+          "collected_at": "2027-01-01T14:24:33+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -5848,7 +6031,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T13:52:58+09:00",
+          "collected_at": "2027-01-01T14:24:33+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -5881,7 +6064,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T13:52:58+09:00",
+          "collected_at": "2027-01-01T14:24:33+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -5971,7 +6154,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T13:52:58+09:00",
+          "collected_at": "2027-01-01T14:24:33+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -5998,7 +6181,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T13:52:58+09:00",
+          "collected_at": "2027-01-01T14:24:33+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -6097,7 +6280,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T13:52:58+09:00",
+          "collected_at": "2027-01-01T14:24:33+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -6190,7 +6373,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T13:52:58+09:00",
+          "collected_at": "2027-01-01T14:24:33+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -6601,7 +6784,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T13:52:58+09:00",
+          "collected_at": "2027-01-01T14:24:33+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -6691,7 +6874,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T13:52:58+09:00",
+          "collected_at": "2027-01-01T14:24:33+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -6724,7 +6907,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T13:52:58+09:00",
+          "collected_at": "2027-01-01T14:24:33+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -6870,7 +7053,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T13:53:07+09:00",
+          "collected_at": "2027-01-01T14:24:41+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -6964,7 +7147,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:53:07+09:00",
+          "collected_at": "2027-01-01T14:24:41+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -7455,7 +7638,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:53:07+09:00",
+          "collected_at": "2027-01-01T14:24:42+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -7530,7 +7713,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T13:53:07+09:00",
+          "collected_at": "2027-01-01T14:24:42+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -7538,7 +7721,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:53:07+09:00",
+          "collected_at": "2027-01-01T14:24:42+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -7584,10 +7767,18 @@
               "4": 2,
               "5": 1,
               "6": 4
+            },
+            "ability": {
+              "1": 3,
+              "2": 2,
+              "3": 5,
+              "4": 3,
+              "5": 6,
+              "6": 1
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T13:53:07+09:00",
+          "collected_at": "2027-01-01T14:24:42+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -7606,6 +7797,39 @@
           "collected_at": "2027-01-01T13:35:17+09:00",
           "phase": "morning",
           "detail": "元データ未取得"
+        },
+        "ability": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 50.0,
+              "previous_index": 51.0
+            },
+            "2": {
+              "index": 53.0,
+              "previous_index": 50.0
+            },
+            "3": {
+              "index": 48.0,
+              "previous_index": 48.0
+            },
+            "4": {
+              "index": 50.0,
+              "previous_index": 48.0
+            },
+            "5": {
+              "index": 42.0,
+              "previous_index": 36.0
+            },
+            "6": {
+              "index": 54.0,
+              "previous_index": 53.0
+            }
+          },
+          "source": "https://www.boatrace.jp/static_extra/pc_static/download/data/kibetsu/fan2610.lzh",
+          "collected_at": "2027-01-01T14:24:41+09:00",
+          "phase": "morning",
+          "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
         }
       },
       "attempts": [
@@ -7648,6 +7872,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:24:42+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -7672,7 +7916,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5128
+      "missing_rate": 0.5
     },
     "5": {
       "fields": {
@@ -7735,7 +7979,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T13:53:18+09:00",
+          "collected_at": "2027-01-01T14:24:53+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -7798,7 +8042,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T13:53:18+09:00",
+          "collected_at": "2027-01-01T14:24:53+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -7831,7 +8075,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T13:53:18+09:00",
+          "collected_at": "2027-01-01T14:24:53+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -7921,7 +8165,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T13:53:18+09:00",
+          "collected_at": "2027-01-01T14:24:53+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -7948,7 +8192,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T13:53:18+09:00",
+          "collected_at": "2027-01-01T14:24:53+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -8047,7 +8291,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T13:53:18+09:00",
+          "collected_at": "2027-01-01T14:24:53+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -8140,7 +8384,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T13:53:18+09:00",
+          "collected_at": "2027-01-01T14:24:53+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -8551,7 +8795,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T13:53:18+09:00",
+          "collected_at": "2027-01-01T14:24:53+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -8641,7 +8885,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T13:53:18+09:00",
+          "collected_at": "2027-01-01T14:24:53+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -8674,7 +8918,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T13:53:18+09:00",
+          "collected_at": "2027-01-01T14:24:53+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -8820,7 +9064,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T13:53:27+09:00",
+          "collected_at": "2027-01-01T14:25:01+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -8914,7 +9158,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:53:27+09:00",
+          "collected_at": "2027-01-01T14:25:01+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -9368,7 +9612,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:53:27+09:00",
+          "collected_at": "2027-01-01T14:25:01+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -9443,7 +9687,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T13:53:27+09:00",
+          "collected_at": "2027-01-01T14:25:01+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -9451,7 +9695,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:53:27+09:00",
+          "collected_at": "2027-01-01T14:25:01+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -9497,10 +9741,18 @@
               "4": 4,
               "5": 3,
               "6": 1
+            },
+            "ability": {
+              "1": 1,
+              "2": 4,
+              "3": 1,
+              "4": 1,
+              "5": 5,
+              "6": 6
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T13:53:27+09:00",
+          "collected_at": "2027-01-01T14:25:01+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -9519,6 +9771,39 @@
           "collected_at": "2027-01-01T13:35:35+09:00",
           "phase": "morning",
           "detail": "元データ未取得"
+        },
+        "ability": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 52.0,
+              "previous_index": 51.0
+            },
+            "2": {
+              "index": 51.0,
+              "previous_index": 48.0
+            },
+            "3": {
+              "index": 52.0,
+              "previous_index": 52.0
+            },
+            "4": {
+              "index": 52.0,
+              "previous_index": 53.0
+            },
+            "5": {
+              "index": 49.0,
+              "previous_index": 48.0
+            },
+            "6": {
+              "index": 33.0,
+              "previous_index": 31.0
+            }
+          },
+          "source": "https://www.boatrace.jp/static_extra/pc_static/download/data/kibetsu/fan2610.lzh",
+          "collected_at": "2027-01-01T14:25:01+09:00",
+          "phase": "morning",
+          "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
         }
       },
       "attempts": [
@@ -9561,6 +9846,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:25:01+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -9585,7 +9890,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5128
+      "missing_rate": 0.5
     },
     "6": {
       "fields": {
@@ -9648,7 +9953,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T13:53:37+09:00",
+          "collected_at": "2027-01-01T14:25:12+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -9711,7 +10016,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T13:53:37+09:00",
+          "collected_at": "2027-01-01T14:25:12+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -9744,7 +10049,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T13:53:37+09:00",
+          "collected_at": "2027-01-01T14:25:12+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -9841,7 +10146,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T13:53:37+09:00",
+          "collected_at": "2027-01-01T14:25:12+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -9868,7 +10173,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T13:53:37+09:00",
+          "collected_at": "2027-01-01T14:25:12+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -9967,7 +10272,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T13:53:37+09:00",
+          "collected_at": "2027-01-01T14:25:12+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -10060,7 +10365,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T13:53:37+09:00",
+          "collected_at": "2027-01-01T14:25:12+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -10471,7 +10776,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T13:53:37+09:00",
+          "collected_at": "2027-01-01T14:25:12+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -10561,7 +10866,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T13:53:37+09:00",
+          "collected_at": "2027-01-01T14:25:12+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -10594,7 +10899,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T13:53:37+09:00",
+          "collected_at": "2027-01-01T14:25:12+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -10740,7 +11045,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T13:53:45+09:00",
+          "collected_at": "2027-01-01T14:25:19+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -10834,7 +11139,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:53:45+09:00",
+          "collected_at": "2027-01-01T14:25:19+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -11265,7 +11570,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:53:45+09:00",
+          "collected_at": "2027-01-01T14:25:19+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -11340,7 +11645,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T13:53:45+09:00",
+          "collected_at": "2027-01-01T14:25:19+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -11348,7 +11653,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:53:45+09:00",
+          "collected_at": "2027-01-01T14:25:19+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -11393,10 +11698,18 @@
               "4": 4,
               "5": 6,
               "6": 5
+            },
+            "ability": {
+              "1": 5,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 1,
+              "6": 6
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T13:53:45+09:00",
+          "collected_at": "2027-01-01T14:25:19+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -11415,6 +11728,39 @@
           "collected_at": "2027-01-01T13:35:53+09:00",
           "phase": "morning",
           "detail": "元データ未取得"
+        },
+        "ability": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 47.0,
+              "previous_index": 46.0
+            },
+            "2": {
+              "index": 57.0,
+              "previous_index": 62.0
+            },
+            "3": {
+              "index": 54.0,
+              "previous_index": 54.0
+            },
+            "4": {
+              "index": 50.0,
+              "previous_index": 48.0
+            },
+            "5": {
+              "index": 65.0,
+              "previous_index": 61.0
+            },
+            "6": {
+              "index": 31.0,
+              "previous_index": 0.0
+            }
+          },
+          "source": "https://www.boatrace.jp/static_extra/pc_static/download/data/kibetsu/fan2610.lzh",
+          "collected_at": "2027-01-01T14:25:19+09:00",
+          "phase": "morning",
+          "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
         }
       },
       "attempts": [
@@ -11457,6 +11803,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:25:19+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -11481,7 +11847,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5128
+      "missing_rate": 0.5
     },
     "7": {
       "fields": {
@@ -11544,7 +11910,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T13:53:56+09:00",
+          "collected_at": "2027-01-01T14:25:29+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -11607,7 +11973,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T13:53:56+09:00",
+          "collected_at": "2027-01-01T14:25:29+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -11640,7 +12006,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T13:53:56+09:00",
+          "collected_at": "2027-01-01T14:25:29+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -11730,7 +12096,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T13:53:56+09:00",
+          "collected_at": "2027-01-01T14:25:29+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -11757,7 +12123,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T13:53:56+09:00",
+          "collected_at": "2027-01-01T14:25:29+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -11856,7 +12222,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T13:53:56+09:00",
+          "collected_at": "2027-01-01T14:25:29+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -11949,7 +12315,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T13:53:56+09:00",
+          "collected_at": "2027-01-01T14:25:29+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -12360,7 +12726,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T13:53:56+09:00",
+          "collected_at": "2027-01-01T14:25:29+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -12450,7 +12816,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T13:53:56+09:00",
+          "collected_at": "2027-01-01T14:25:29+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -12483,7 +12849,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T13:53:56+09:00",
+          "collected_at": "2027-01-01T14:25:29+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -12629,7 +12995,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T13:54:00+09:00",
+          "collected_at": "2027-01-01T14:25:33+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -12723,7 +13089,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:00+09:00",
+          "collected_at": "2027-01-01T14:25:33+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -13145,7 +13511,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:00+09:00",
+          "collected_at": "2027-01-01T14:25:33+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -13220,7 +13586,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T13:54:00+09:00",
+          "collected_at": "2027-01-01T14:25:33+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -13228,7 +13594,7 @@
           "status": "verified",
           "value": true,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:00+09:00",
+          "collected_at": "2027-01-01T14:25:33+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -13273,10 +13639,18 @@
               "4": 1,
               "5": 5,
               "6": 5
+            },
+            "ability": {
+              "1": 2,
+              "2": 4,
+              "3": 1,
+              "4": 5,
+              "5": 3,
+              "6": 6
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T13:54:00+09:00",
+          "collected_at": "2027-01-01T14:25:33+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -13295,6 +13669,39 @@
           "collected_at": "2027-01-01T13:36:07+09:00",
           "phase": "morning",
           "detail": "元データ未取得"
+        },
+        "ability": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 49.0,
+              "previous_index": 52.0
+            },
+            "2": {
+              "index": 43.0,
+              "previous_index": 45.0
+            },
+            "3": {
+              "index": 62.0,
+              "previous_index": 59.0
+            },
+            "4": {
+              "index": 36.0,
+              "previous_index": 34.0
+            },
+            "5": {
+              "index": 45.0,
+              "previous_index": 44.0
+            },
+            "6": {
+              "index": 32.0,
+              "previous_index": 0.0
+            }
+          },
+          "source": "https://www.boatrace.jp/static_extra/pc_static/download/data/kibetsu/fan2610.lzh",
+          "collected_at": "2027-01-01T14:25:33+09:00",
+          "phase": "morning",
+          "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
         }
       },
       "attempts": [
@@ -13337,6 +13744,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:25:33+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -13361,7 +13788,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5128
+      "missing_rate": 0.5
     },
     "8": {
       "fields": {
@@ -13424,7 +13851,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T13:54:12+09:00",
+          "collected_at": "2027-01-01T14:25:44+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -13487,7 +13914,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T13:54:12+09:00",
+          "collected_at": "2027-01-01T14:25:44+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -13520,7 +13947,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T13:54:12+09:00",
+          "collected_at": "2027-01-01T14:25:44+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -13610,7 +14037,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T13:54:12+09:00",
+          "collected_at": "2027-01-01T14:25:44+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -13637,7 +14064,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T13:54:12+09:00",
+          "collected_at": "2027-01-01T14:25:44+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -13736,7 +14163,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T13:54:12+09:00",
+          "collected_at": "2027-01-01T14:25:44+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -13829,7 +14256,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T13:54:12+09:00",
+          "collected_at": "2027-01-01T14:25:44+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -14240,7 +14667,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T13:54:12+09:00",
+          "collected_at": "2027-01-01T14:25:44+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -14330,7 +14757,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T13:54:12+09:00",
+          "collected_at": "2027-01-01T14:25:44+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -14363,7 +14790,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T13:54:12+09:00",
+          "collected_at": "2027-01-01T14:25:44+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -14509,7 +14936,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T13:54:16+09:00",
+          "collected_at": "2027-01-01T14:25:48+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -14603,7 +15030,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:16+09:00",
+          "collected_at": "2027-01-01T14:25:48+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -15099,7 +15526,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:16+09:00",
+          "collected_at": "2027-01-01T14:25:49+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -15174,7 +15601,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T13:54:16+09:00",
+          "collected_at": "2027-01-01T14:25:49+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -15182,7 +15609,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:16+09:00",
+          "collected_at": "2027-01-01T14:25:49+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -15228,10 +15655,18 @@
               "4": 1,
               "5": 2,
               "6": 4
+            },
+            "ability": {
+              "1": 6,
+              "2": 2,
+              "3": 4,
+              "4": 1,
+              "5": 5,
+              "6": 3
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T13:54:16+09:00",
+          "collected_at": "2027-01-01T14:25:49+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -15250,6 +15685,39 @@
           "collected_at": "2027-01-01T13:36:22+09:00",
           "phase": "morning",
           "detail": "元データ未取得"
+        },
+        "ability": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 43.0,
+              "previous_index": 45.0
+            },
+            "2": {
+              "index": 50.0,
+              "previous_index": 52.0
+            },
+            "3": {
+              "index": 47.0,
+              "previous_index": 46.0
+            },
+            "4": {
+              "index": 69.0,
+              "previous_index": 72.0
+            },
+            "5": {
+              "index": 44.0,
+              "previous_index": 42.0
+            },
+            "6": {
+              "index": 49.0,
+              "previous_index": 49.0
+            }
+          },
+          "source": "https://www.boatrace.jp/static_extra/pc_static/download/data/kibetsu/fan2610.lzh",
+          "collected_at": "2027-01-01T14:25:48+09:00",
+          "phase": "morning",
+          "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
         }
       },
       "attempts": [
@@ -15292,6 +15760,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:25:49+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -15316,7 +15804,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5128
+      "missing_rate": 0.5
     },
     "9": {
       "fields": {
@@ -15379,7 +15867,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T13:54:27+09:00",
+          "collected_at": "2027-01-01T14:25:59+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -15442,7 +15930,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T13:54:27+09:00",
+          "collected_at": "2027-01-01T14:25:59+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -15475,7 +15963,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T13:54:27+09:00",
+          "collected_at": "2027-01-01T14:25:59+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -15565,7 +16053,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T13:54:27+09:00",
+          "collected_at": "2027-01-01T14:25:59+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -15592,7 +16080,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T13:54:27+09:00",
+          "collected_at": "2027-01-01T14:25:59+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -15691,7 +16179,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T13:54:27+09:00",
+          "collected_at": "2027-01-01T14:25:59+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -15784,7 +16272,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T13:54:27+09:00",
+          "collected_at": "2027-01-01T14:25:59+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -16195,7 +16683,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T13:54:27+09:00",
+          "collected_at": "2027-01-01T14:25:59+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -16285,7 +16773,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T13:54:27+09:00",
+          "collected_at": "2027-01-01T14:25:59+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -16318,7 +16806,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T13:54:27+09:00",
+          "collected_at": "2027-01-01T14:25:59+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -16464,7 +16952,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T13:54:30+09:00",
+          "collected_at": "2027-01-01T14:26:02+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -16558,7 +17046,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:30+09:00",
+          "collected_at": "2027-01-01T14:26:02+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -16983,7 +17471,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:30+09:00",
+          "collected_at": "2027-01-01T14:26:02+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -17058,7 +17546,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T13:54:30+09:00",
+          "collected_at": "2027-01-01T14:26:02+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -17066,7 +17554,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:30+09:00",
+          "collected_at": "2027-01-01T14:26:02+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -17112,10 +17600,18 @@
               "4": 1,
               "5": 3,
               "6": 4
+            },
+            "ability": {
+              "1": 3,
+              "2": 1,
+              "3": 3,
+              "4": 6,
+              "5": 2,
+              "6": 5
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T13:54:30+09:00",
+          "collected_at": "2027-01-01T14:26:02+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -17134,6 +17630,39 @@
           "collected_at": "2027-01-01T13:36:36+09:00",
           "phase": "morning",
           "detail": "元データ未取得"
+        },
+        "ability": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 44.0,
+              "previous_index": 40.0
+            },
+            "2": {
+              "index": 49.0,
+              "previous_index": 47.0
+            },
+            "3": {
+              "index": 44.0,
+              "previous_index": 46.0
+            },
+            "4": {
+              "index": 33.0,
+              "previous_index": 31.0
+            },
+            "5": {
+              "index": 48.0,
+              "previous_index": 45.0
+            },
+            "6": {
+              "index": 42.0,
+              "previous_index": 36.0
+            }
+          },
+          "source": "https://www.boatrace.jp/static_extra/pc_static/download/data/kibetsu/fan2610.lzh",
+          "collected_at": "2027-01-01T14:26:02+09:00",
+          "phase": "morning",
+          "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
         }
       },
       "attempts": [
@@ -17176,6 +17705,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:26:02+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -17200,7 +17749,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5128
+      "missing_rate": 0.5
     },
     "10": {
       "fields": {
@@ -17263,7 +17812,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T13:54:40+09:00",
+          "collected_at": "2027-01-01T14:26:14+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -17326,7 +17875,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T13:54:40+09:00",
+          "collected_at": "2027-01-01T14:26:14+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -17359,7 +17908,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T13:54:40+09:00",
+          "collected_at": "2027-01-01T14:26:14+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -17442,7 +17991,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T13:54:40+09:00",
+          "collected_at": "2027-01-01T14:26:14+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -17469,7 +18018,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T13:54:40+09:00",
+          "collected_at": "2027-01-01T14:26:14+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -17568,7 +18117,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T13:54:40+09:00",
+          "collected_at": "2027-01-01T14:26:14+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -17661,7 +18210,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T13:54:40+09:00",
+          "collected_at": "2027-01-01T14:26:14+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -18072,7 +18621,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T13:54:40+09:00",
+          "collected_at": "2027-01-01T14:26:14+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -18162,7 +18711,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T13:54:40+09:00",
+          "collected_at": "2027-01-01T14:26:14+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -18195,7 +18744,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T13:54:40+09:00",
+          "collected_at": "2027-01-01T14:26:14+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -18341,7 +18890,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T13:54:41+09:00",
+          "collected_at": "2027-01-01T14:26:15+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -18435,7 +18984,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:41+09:00",
+          "collected_at": "2027-01-01T14:26:15+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -18925,7 +19474,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:41+09:00",
+          "collected_at": "2027-01-01T14:26:15+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -19000,7 +19549,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T13:54:41+09:00",
+          "collected_at": "2027-01-01T14:26:15+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -19008,7 +19557,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:41+09:00",
+          "collected_at": "2027-01-01T14:26:15+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -19054,10 +19603,18 @@
               "4": 1,
               "5": 4,
               "6": 2
+            },
+            "ability": {
+              "1": 1,
+              "2": 5,
+              "3": 1,
+              "4": 3,
+              "5": 3,
+              "6": 6
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T13:54:41+09:00",
+          "collected_at": "2027-01-01T14:26:15+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -19076,6 +19633,39 @@
           "collected_at": "2027-01-01T13:36:47+09:00",
           "phase": "morning",
           "detail": "元データ未取得"
+        },
+        "ability": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 53.0,
+              "previous_index": 54.0
+            },
+            "2": {
+              "index": 48.0,
+              "previous_index": 46.0
+            },
+            "3": {
+              "index": 53.0,
+              "previous_index": 50.0
+            },
+            "4": {
+              "index": 52.0,
+              "previous_index": 54.0
+            },
+            "5": {
+              "index": 52.0,
+              "previous_index": 51.0
+            },
+            "6": {
+              "index": 44.0,
+              "previous_index": 44.0
+            }
+          },
+          "source": "https://www.boatrace.jp/static_extra/pc_static/download/data/kibetsu/fan2610.lzh",
+          "collected_at": "2027-01-01T14:26:15+09:00",
+          "phase": "morning",
+          "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
         }
       },
       "attempts": [
@@ -19118,6 +19708,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:26:15+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -19142,7 +19752,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5128
+      "missing_rate": 0.5
     },
     "11": {
       "fields": {
@@ -19205,7 +19815,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T13:54:43+09:00",
+          "collected_at": "2027-01-01T14:26:17+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -19268,7 +19878,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T13:54:43+09:00",
+          "collected_at": "2027-01-01T14:26:17+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -19301,7 +19911,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T13:54:43+09:00",
+          "collected_at": "2027-01-01T14:26:17+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -19384,7 +19994,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T13:54:43+09:00",
+          "collected_at": "2027-01-01T14:26:17+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -19411,7 +20021,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T13:54:43+09:00",
+          "collected_at": "2027-01-01T14:26:17+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -19510,7 +20120,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T13:54:44+09:00",
+          "collected_at": "2027-01-01T14:26:18+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -19603,7 +20213,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T13:54:44+09:00",
+          "collected_at": "2027-01-01T14:26:18+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -20014,7 +20624,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T13:54:44+09:00",
+          "collected_at": "2027-01-01T14:26:18+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -20104,7 +20714,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T13:54:44+09:00",
+          "collected_at": "2027-01-01T14:26:18+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -20137,7 +20747,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T13:54:44+09:00",
+          "collected_at": "2027-01-01T14:26:18+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -20283,7 +20893,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T13:54:44+09:00",
+          "collected_at": "2027-01-01T14:26:18+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -20377,7 +20987,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:44+09:00",
+          "collected_at": "2027-01-01T14:26:18+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -20882,7 +21492,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:45+09:00",
+          "collected_at": "2027-01-01T14:26:18+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -20957,7 +21567,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T13:54:45+09:00",
+          "collected_at": "2027-01-01T14:26:18+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -20965,7 +21575,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:45+09:00",
+          "collected_at": "2027-01-01T14:26:18+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -21011,10 +21621,18 @@
               "4": 1,
               "5": 4,
               "6": 6
+            },
+            "ability": {
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 6,
+              "6": 5
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T13:54:45+09:00",
+          "collected_at": "2027-01-01T14:26:18+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -21033,6 +21651,39 @@
           "collected_at": "2027-01-01T13:36:48+09:00",
           "phase": "morning",
           "detail": "元データ未取得"
+        },
+        "ability": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 65.0,
+              "previous_index": 61.0
+            },
+            "2": {
+              "index": 52.0,
+              "previous_index": 52.0
+            },
+            "3": {
+              "index": 50.0,
+              "previous_index": 51.0
+            },
+            "4": {
+              "index": 47.0,
+              "previous_index": 50.0
+            },
+            "5": {
+              "index": 44.0,
+              "previous_index": 45.0
+            },
+            "6": {
+              "index": 46.0,
+              "previous_index": 45.0
+            }
+          },
+          "source": "https://www.boatrace.jp/static_extra/pc_static/download/data/kibetsu/fan2610.lzh",
+          "collected_at": "2027-01-01T14:26:18+09:00",
+          "phase": "morning",
+          "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
         }
       },
       "attempts": [
@@ -21075,6 +21726,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:26:18+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -21099,7 +21770,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5128
+      "missing_rate": 0.5
     },
     "12": {
       "fields": {
@@ -21162,7 +21833,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -21225,7 +21896,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -21258,7 +21929,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -21334,7 +22005,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -21361,7 +22032,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -21460,7 +22131,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -21553,7 +22224,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -21964,7 +22635,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -22054,7 +22725,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -22087,7 +22758,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -22233,7 +22904,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -22327,7 +22998,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -22813,7 +23484,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -22888,7 +23559,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -22896,7 +23567,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -22942,10 +23613,18 @@
               "4": 4,
               "5": 6,
               "6": 1
+            },
+            "ability": {
+              "1": 1,
+              "2": 4,
+              "3": 3,
+              "4": 6,
+              "5": 5,
+              "6": 2
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T13:54:46+09:00",
+          "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -22964,6 +23643,39 @@
           "collected_at": "2027-01-01T13:36:50+09:00",
           "phase": "morning",
           "detail": "元データ未取得"
+        },
+        "ability": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 62.0,
+              "previous_index": 59.0
+            },
+            "2": {
+              "index": 51.0,
+              "previous_index": 52.0
+            },
+            "3": {
+              "index": 52.0,
+              "previous_index": 53.0
+            },
+            "4": {
+              "index": 44.0,
+              "previous_index": 48.0
+            },
+            "5": {
+              "index": 48.0,
+              "previous_index": 48.0
+            },
+            "6": {
+              "index": 57.0,
+              "previous_index": 62.0
+            }
+          },
+          "source": "https://www.boatrace.jp/static_extra/pc_static/download/data/kibetsu/fan2610.lzh",
+          "collected_at": "2027-01-01T14:26:20+09:00",
+          "phase": "morning",
+          "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
         }
       },
       "attempts": [
@@ -23006,6 +23718,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:26:20+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -23030,9 +23762,9 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5128
+      "missing_rate": 0.5
     }
   },
   "meeting_status": "held",
-  "updated_at": "2027-01-01T13:54:46+09:00"
+  "updated_at": "2027-01-01T14:26:20+09:00"
 }
