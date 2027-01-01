@@ -15,7 +15,7 @@ EARLY=('entry','racer_stats','motor_rate','comments','motor_history','motor_prev
 LATER=('exhibition_st','entry_order','exhibition_time','lap_time','turn_time','straight_time','tilt','parts','exhibition_weather','start_exhibition_evaluation','odds','result','payout','race_weather')
 # 大村公式だけにある項目。芦屋の ability(能力指数)と qualification_scenarios(得点率早見)は大村公式にない。
 VENUE_EARLY=('pre_inspection_time','leg_evaluation')
-VENUE_LATER=('expert_prediction','exhibition_rating','latest_comments')
+VENUE_LATER=('scratched','expert_prediction','exhibition_rating','latest_comments')
 FREEZE={'comments','score_rate','leg_evaluation'}
 ALL=EARLY+LATER+extras.EXTRA+VENUE_EARLY+VENUE_LATER
 # レース前に出る項目だけを集めるモード。prefetchは前日の先取りで、朝の値で更新できる。
@@ -108,11 +108,17 @@ def local_race(page, d, day, race, phase, src, daily, done):
     put('meeting_results',lambda:meeting,detail='対象レースより前の結果だけを保存')
     put('meeting_st',lambda:mst,detail='今節平均ST。まだ走っていない艇は空欄',status=lambda v:'verified' if any(x['average_st'] is not None for x in v.values()) or not any(meeting.values()) else 'partial')
     put('leg_evaluation',lambda:legs,detail='日刊スポーツ記者による出足・伸び足・回り足とモーター評価(1〜7)')
-    put('comments',lambda:omura.comments(s,entry)[0],status=lambda v:'verified' if all(v.values()) else 'partial')
+    def comment():
+        try: return omura.comments(s,entry)[0]
+        except ValueError:
+            u=local_url('yosou/comment.php',day)
+            if 'comments' not in daily: daily['comments']=fetch(page,u,omura.all_comments)
+            return {k:daily['comments'].get(e['registration'],'') for k,e in entry.items()}
+    put('comments',comment,status=lambda v:'verified' if all(v.values()) else 'partial')
     put('reporter_prediction',lambda:{**omura.prediction(s),'marks':marks},detail='前日予想。買い目は画像のため保存できない')
     def course():
         v,span=omura.course_stats(s,entry);return v
-    put('course_stats',course,detail='全国成績。艇番と同じコースだけが載る。その他は4着以下など',status=lambda v:'verified' if all(None not in x[0]['finish_rates'] and x[0]['average_st'] is not None for x in v.values()) else 'partial')
+    put('course_stats',course,detail='全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手',status=lambda v:'verified' if all(x is None or (None not in x[0]['finish_rates'] and x[0]['average_st'] is not None) for x in v.values()) else 'partial')
     put('course_last10',lambda:omura.last10(s,entry),detail='枠番別。進入の空欄は枠なり',status=lambda v:'verified' if all(x['count']==10 for x in v.values()) else 'partial')
     full=lambda v:'verified' if complete(v) else 'partial'
     put('score_rate',lambda:by_entry((daily['points'] or [None])[0],entry),local_url('yosou/point.php',day),detail=(daily['points'] or [None,'未取得'])[1],status=full)
@@ -127,13 +133,15 @@ def local_race(page, d, day, race, phase, src, daily, done):
         return out
     put('motor_history',history,local_url('data/motor_d.php'),detail='このモーターの直近3節。新しい節から順')
     if phase in EARLY_PHASES: return entry
-    later=['exhibition_st','entry_order','exhibition_time','lap_time','turn_time','straight_time','tilt','parts','start_exhibition_evaluation','exhibition_rating']
-    try: order,starts,v,at=omura.exhibition(s,day,race,entry)
+    later=['scratched','exhibition_st','entry_order','exhibition_time','lap_time','turn_time','straight_time','tilt','parts','start_exhibition_evaluation','exhibition_rating']
+    try: order,starts,v,at,out=omura.exhibition(s,day,race,entry)
     except Exception as e: failure(d,later+['expert_prediction','exhibition_weather'],url,phase,e)
     else:
-        note=f'直前情報 {at} 更新'
-        for n in ('exhibition_time','lap_time','turn_time','straight_time','tilt','parts','exhibition_rating'): field(d,n,v[n],url,phase,detail=note,status=full(v[n]))
-        whole=len(order)==6 and complete(starts);state='verified' if whole else 'partial'
+        note=f'直前情報 {at} 更新'+(f'。{"・".join(out)}号艇は欠場' if out else '')
+        boats=LANES-set(out);have=lambda x:'verified' if all(x.get(k) is not None for k in boats) else 'partial'
+        field(d,'scratched',out,url,phase,detail=note)
+        for n in ('exhibition_time','lap_time','turn_time','straight_time','tilt','parts','exhibition_rating'): field(d,n,v[n],url,phase,detail=note,status=have(v[n]))
+        whole=set(order)==boats and complete(starts);state='verified' if whole else 'partial'
         field(d,'entry_order',order,url,phase,detail=note,status=state);field(d,'exhibition_st',starts,url,phase,detail=note,status=state)
         field(d,'start_exhibition_evaluation',{'order':order,'st':starts,'start_type':v['start_type'],'method':'official measured data only; no invented grade'},url,phase,detail=note,status='derived' if whole else 'partial')
         try:
@@ -145,7 +153,7 @@ def local_race(page, d, day, race, phase, src, daily, done):
         v=omura.comments(s,entry)[1]
         if not any(v.values()): raise ValueError('更新待ち: 当日コメント')
         return v
-    put('latest_comments',latest,detail='当日気配のコメント。レース後に話した内容を含むことがある。ない艇は空欄',status=lambda v:'verified' if all(v.values()) else 'partial')
+    put('latest_comments',latest,detail='当日気配のコメント。レース後に話した内容を含むことがある。ない艇は空欄')
     return entry
 
 def local_result(page, d, day, race, phase, entry):
@@ -330,7 +338,7 @@ def main():
             # 締切前のオッズは、確定オッズで消えないよう別に残す。
             if (new.get('odds',{}).get('value') or {}).get('type')=='snapshot': rec['fields']['odds_before']=new['odds'].copy()
             try:
-                if a.phase not in EARLY_PHASES:
+                if a.phase not in EARLY_PHASES and not (rec['fields'].get('scratched') or {}).get('value'):
                     filled=extras.backup_exhibition(rec['fields'],src,race,a.phase,field,st)
                     if filled: print(f'{race}R Open APIで補完:',', '.join(filled))
             except Exception as e: print(f'{race}R 展示の予備: {str(e)[:180]}')

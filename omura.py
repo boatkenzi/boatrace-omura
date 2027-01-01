@@ -117,6 +117,16 @@ def comments(s, entry):
         check(entry,k,c[1]);a,_,b=text(c[2]).partition('(当日気配)')
         base[k]=a.strip();latest[k]=b.strip();m=re.search(r'([1-7])点',compact(c[3].get_text()));score[k]=int(m[1]) if m else None
     return need(base,'コメント'),latest,score
+def all_comments(s):
+    """全選手コメントのページ -> {登録番号: コメント}。レースのページにコメント欄がないときに使う。"""
+    t=find_table(s,'選手名','コメント','モーター');out={}
+    for r in rows_of(t):
+        c=cells(r);a=r.find('a',href=re.compile(r'toban=\d{4}'))
+        if a and len(c)>=3:
+            i=next(j for j,x in enumerate(c) if a in x.descendants)
+            out[re.search(r'toban=(\d{4})',a['href'])[1]]=text(c[i+1]).partition('(当日気配)')[0].strip()
+    if not out: raise ValueError('全選手コメントがない')
+    return out
 def check(entry,k,node):
     if compact(node.get_text())!=compact(entry[k]['name']): raise ValueError('選手名が出走表と違う')
 
@@ -147,9 +157,14 @@ def course_stats(s, entry):
         k=compact(c[0].get_text()) if c else ''
         if k not in LANES or len(c)!=3 or i+1>=len(rows) or len(rows[i+1])!=3: continue
         check(entry,k,c[1]);v=[number(x,0,100) for x in c[2].stripped_strings];n=rows[i+1]
+        top3=number(n[0].get_text(),0,100)
+        # 「その他」が0%のときは欄ごと省かれる。3連率と合うときだけ0とみなす。
+        if len(v)==3 and None not in v and top3 is not None and top3>=99.9 and abs(sum(v)-top3)<=3: v=v+[0.0]
         if len(v)!=4: v=[None]*4
-        out[k]=[{'course':k,'finish_rates':v[:3],'other_rate':v[3],'top3_rate':number(n[0].get_text(),0,100),'average_st':st(n[1].get_text()),'start_rank':number(n[2].get_text(),1,6)}]
+        out[k]=[{'course':k,'finish_rates':v[:3],'other_rate':v[3],'top3_rate':top3,'average_st':st(n[1].get_text()),'start_rank':number(n[2].get_text(),1,6)}]
     m=re.search(r'(\d{4}年\d+月\d+日)\D{1,3}(\d{4}年\d+月\d+日)の値',compact(s.get_text()))
+    if not out: raise ValueError('コース別成績がない')
+    for k in LANES: out.setdefault(k,None)  # そのコースの成績がない選手は行が載らない
     return need(out,'コース別成績'),(f'{m[1]}〜{m[2]}' if m else '期間不明')
 
 def last10(s, entry):
@@ -169,25 +184,27 @@ def last10(s, entry):
     return need(out,'過去10走')
 
 def exhibition(s, day, race, entry):
-    """展示後の表。別のレースの表が出ているときは使わない。"""
+    """展示後の表。別のレースの表が出ているときは使わない。欠場の艇は進入とSTから除く。"""
     if '展示航走終了後の直前生予想' not in compact(s.get_text()): raise ValueError('更新待ち: 直前情報')
     head=next((compact(h.get_text()) for h in s.find_all(['h2','h3','h4']) if '更新時間' in h.get_text()),'')
     m=re.search(r'(\d{4})年(\d{1,2})月(\d{1,2})日.*?第(\d{1,2})R.*?更新時間:?(\d{1,2}:\d{2})',head)
     if not m or f'{m[1]}-{int(m[2]):02}-{int(m[3]):02}'!=day or int(m[4])!=int(race): raise ValueError('更新待ち: 直前情報が対象レースのものではない')
     t=find_table(s,'進入','展示T','回り足','直線','チルト');names=('exhibition_time','lap_time','turn_time','straight_time','tilt','parts','start_type','exhibition_rating')
-    out={n:{} for n in names};order=[];starts={};lane={compact(e['name']):k for k,e in entry.items()}
+    out={n:{} for n in names};order=[];starts={};scratched=[];lane={compact(e['name']):k for k,e in entry.items()}
     for r in rows_of(t)[1:]:
         c=cells(r)
         if len(c)!=11: raise ValueError('直前情報の列数')
         k=lane.get(compact(c[1].get_text()))
         if k is None or compact(c[0].get_text())!=k: raise ValueError('直前情報の艇番と選手名')
-        order.append(k);starts[k]=st(c[2].get_text());v=[x.get_text() for x in c]
+        v=[x.get_text() for x in c]
+        if '欠場' in compact(r.get_text()): scratched.append(k)
+        else: order.append(k);starts[k]=st(v[2])
         for n,i,lo,hi in (('exhibition_time',3,5,9),('lap_time',4,20,60),('turn_time',5,3,15),('straight_time',6,3,15),('tilt',7,-2,4),('exhibition_rating',10,1,7)): out[n][k]=number(v[i],lo,hi)
         out['parts'][k]=text(c[8]) or '公式欄空白';out['start_type'][k]=compact(v[9])
     if not order or len(set(order))!=len(order): raise ValueError('直前情報が空')
     for n in names:
         for k in LANES: out[n].setdefault(k,None)
-    return order,starts,out,m[5]
+    return order,starts,out,m[5],sorted(scratched)
 
 def brackets(x): return {k.strip():v.strip() for k,v in re.findall(r'【(.+?)】\s*([^【]*)',x)}
 def live_report(s):
@@ -240,9 +257,9 @@ def engine_report(s):
     """エンジン通信簿 -> {登録番号: 評価}"""
     out={};x=clean(s.get_text(' '))
     now=None
-    for m in re.finditer(r'モーター評価\s*:\s*(\d)|(\d{1,3})\s*号機\s*\[(\d{4})\][^\[\(]*\(前日評価\s*:\s*(\d?)\s*\)',x):
+    for m in re.finditer(r'モーター評価\s*:\s*(\d)|(\d{1,3})\s*号機\s*\[(\d{4})\][^\[\(]*\(前日評価\s*:\s*([\d-]?)\s*\)',x):
         if m[1]: now=int(m[1])
-        elif now: out[m[3]]={'motor_no':int(m[2]),'rating':now,'previous_rating':int(m[4]) if m[4] else None}
+        elif now: out[m[3]]={'motor_no':int(m[2]),'rating':now,'previous_rating':int(m[4]) if m[4].isdigit() else None}
     if not out: raise ValueError('エンジン通信簿がない')
     return out
 def motor_detail(s, day, meetings=3):

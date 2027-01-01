@@ -12,7 +12,7 @@
 ## 項目
 
 - 芦屋と同じ項目のうち、大村公式にあるもの。芦屋の `ability`（能力指数）と `qualification_scenarios`（得点率早見）は大村公式にない。
-- 大村だけの項目: `leg_evaluation` 出足・伸び足・回り足とモーター評価、`pre_inspection_time` 前検タイム、`expert_prediction` 記者の直前予想、`exhibition_rating` 展示評価、`latest_comments` 当日コメント。
+- 大村だけの項目: `scratched` 欠場の艇番（空なら欠場なし）、`leg_evaluation` 出足・伸び足・回り足とモーター評価、`pre_inspection_time` 前検タイム、`expert_prediction` 記者の直前予想、`exhibition_rating` 展示評価、`latest_comments` 当日コメント。
 - `course_stats` は、その艇番と同じコースの成績だけ（公式にそれしか載っていない）。
 - `racer_stats` の平均STだけは Open API（非公式）の値。大村公式に全国の平均STがないため。
 - 前日予想の買い目は画像なので保存できない。本命度・イン逃げ率・進入枠なり率・印は保存する。

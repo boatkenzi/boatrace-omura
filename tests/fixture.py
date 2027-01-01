@@ -7,7 +7,7 @@ B=[('1','4822','百武翔','佐賀','A2/34歳/52.0kg','0','6.26','46.0','75','28
 ('6','3906','飯山晃三','長崎','B1/49歳/60.8kg','0','3.83','21.0','13','42.3%','4.16','23.7','58','26.0%','5','.21',('2','4','.21','４'))]
 td=lambda *v:''.join(f'<td>{x}</td>' for x in v)
 def head(race='8'): return f'<table><tr><th>{race}R</th><td>予選</td><td>20:59</td></tr></table>'
-def syussou(day='20261231',race='8',live_race='8',opt='12月31日',late=False):
+def syussou(day='20261231',race='8',live_race='8',opt='12月31日',late=False,out=''):
     h=f'<select><option selected>{opt}</option></select>{day}'+head(race)
     h+='<table><tr><th>予想</th><th>艇</th><th colspan=2>選手情報</th><th>F</th><th>データ</th><th>全国</th><th>モーター</th><th>今節成績</th><th>今節<br>平均<br>ST</th><th>事故率</th><th>早見</th></tr><tr><th>L</th><th>当地</th><th>ボート</th></tr>'
     for b,(k,reg,n,br,i,f,nw,n2,mo,m2,lw,l2,bo,b2,ev,avg,run) in enumerate(B):
@@ -19,7 +19,9 @@ def syussou(day='20261231',race='8',live_race='8',opt='12月31日',late=False):
         h+=f'<tr>{td("伸","◎","進",*r[1])}</tr><tr>{td("△","0","回","○",f"{lw}<br>{l2}",f"{bo}<br>{b2}","ST",*r[2])}</tr><tr>{td("M",ev,"着",*r[3])}</tr>'
     h+=f'</table><h2>展示航走終了後の直前生予想</h2><h3>2026年12月31日ただいま<strong><a>第{live_race}R</a></strong>（更新時間：<strong>20:39</strong>）</h3>'
     h+='<table><tr><th>進入</th><th>名前</th><th>ST</th><th>展示T</th><th>一周</th><th>回り足</th><th>直線</th><th>チルト</th><th>部品交換</th><th>スタート</th><th>評価</th></tr>'
-    for b,s in zip(B,('.01','.06','F.08','.06','.10','.12')): h+=f'<tr><th>{b[0]}</th><th>{b[2]}</th>{td(s,"6.91","36.76","6.27","7.35","-0.5","","S","5")}</tr>'
+    for b,s in zip(B,('.01','.06','F.08','.06','.10','.12')):
+        if b[0]==out: h+=f'<tr><th>{b[0]}</th><th>{b[2]}</th>{td("","","","","","","欠場","","")}</tr>';continue
+        h+=f'<tr><th>{b[0]}</th><th>{b[2]}</th>{td(s,"6.91","36.76","6.27","7.35","-0.5","","S","5")}</tr>'
     h+='</table><h2>記者の直前予想</h2><p>【見出し】<strong>百武が負けられない</strong>【本命】１ー２＝４５【狙い目】なし【短評】百武が逃げる。</p><p>【天候】くもり【気温】１１度【水温】１２度【波高】１センチ</p><p>【スタートライン】向い風【風向】北東【風速】１Ｍ</p><h2>6選手のコメント及び評価</h2>'
     h+='<table><tr><th>枠番</th><th>選手名</th><th>コメント</th><th>モーター</th><th>過去の<br>コメント</th></tr>'
     for b in B: h+=f'<tr><th>{b[0]}</th>{td(b[2][0]+"　"+b[2][1:],"出足は良さそう。"+("<br>(当日気配)「調整した」" if b[0]=="1" else ""),f"<p>{b[14]}点</p><p>{b[8]}号機</p>","過去のコメント")}</tr>'

@@ -123,10 +123,20 @@ class OmuraPageTests(unittest.TestCase):
             with self.assertRaises(ValueError): omura.check_syussou(self.s,day,race)
         with self.assertRaises(ValueError): omura.check_kekka(omura.soup(kekka()),'2026-12-30',8)
     def test_exhibition(self):
-        order,starts,v,at=omura.exhibition(self.s,'2026-12-31',8,self.entry)
+        order,starts,v,at,out=omura.exhibition(self.s,'2026-12-31',8,self.entry)
         self.assertEqual((order,starts['3'],starts['1'],at),(list('123456'),'F.08',0.01,'20:39'))
         self.assertEqual((v['lap_time']['1'],v['turn_time']['1'],v['straight_time']['1'],v['tilt']['6'],v['parts']['1']),(36.76,6.27,7.35,-0.5,'公式欄空白'))
         with self.assertRaises(ValueError): omura.exhibition(omura.soup(syussou(live_race='7')),'2026-12-31',8,self.entry)
+    def test_scratched_boat(self):
+        order,starts,v,at,out=omura.exhibition(omura.soup(syussou(out='3')),'2026-12-31',8,self.entry)
+        self.assertEqual((order,out,'3' in starts,v['exhibition_time']['3']),(list('12456'),['3'],False,None))
+    def test_course_stats_gaps(self):
+        h=syussou().replace('<p>68</p><p>18</p><p>0</p><p>13</p>','<p>92</p><p>7</p><p>0</p>',1).replace('86.4%','100.0%',1)
+        i=h.index('<tr><th rowspan=3>5</th>');j=h.index('<tr><th rowspan=3>6</th>');v,_=omura.course_stats(omura.soup(h[:i]+h[j:]),self.entry)
+        self.assertEqual((v['1'][0]['finish_rates'],v['1'][0]['other_rate'],v['5']),([92.0,7.0,0.0],0.0,None))
+    def test_all_comments(self):
+        h='<table><tr><th>選手名</th><th>コメント</th><th>モーター</th><th>過去</th></tr><tr><td><a href="x?toban=4497">桑原 悠</a></td><td>普通くらい。</td><td>5点</td><td></td></tr></table>'
+        self.assertEqual(omura.all_comments(omura.soup(h)),{'4497':'普通くらい。'})
     def test_prediction_comments_weather(self):
         p=omura.prediction(self.s);self.assertEqual((p['confidence'],p['inner_escape_rate'],p['lane_order_rate'],p['entry'],p['comment']),(80,75,70,'123/456','百武がインからミスなく運ぶ'))
         base,latest,score=omura.comments(self.s,self.entry);self.assertEqual((base['1'],latest['1'],latest['2'],score['2']),('出足は良さそう。','「調整した」','',6))
@@ -139,7 +149,7 @@ class OmuraPageTests(unittest.TestCase):
         self.assertEqual((r['5']['finish'],r['1']['name_time'],p,t),('2','百武翔1\'49"4',[{'combination':'1-5-2','yen':1670}],'逃げ'));self.assertEqual(omura.race_weather(s)['wave'],'1cm')
         with self.assertRaises(ValueError): omura.result(omura.soup(kekka(empty=True)),self.entry)
     def test_daily_pages(self):
-        e=omura.engine_report(omura.soup('<h2>モーター評価：7</h2><table><tr><td><a>30号機</a><br>[4352]下條 雄太郎<br>(前日評価：6)</td></tr></table><h2>モーター評価：5</h2><td>69号機<br>[3473]石川 真二<br>(前日評価：5)</td>'))
+        e=omura.engine_report(omura.soup('<h2>モーター評価：7</h2><table><tr><td><a>30号機</a><br>[4352]下條 雄太郎<br>(前日評価：6)</td></tr></table><h2>モーター評価：5</h2><td>69号機<br>[3473]石川 真二<br>(前日評価：-)</td>'))
         self.assertEqual((e['4352'],e['3473']['rating']),({'motor_no':30,'rating':7,'previous_rating':6},5))
         m=omura.motor_detail(omura.soup('<p>2027.1.1 先の節</p><p>成績：</p><p>選手：</p><p>2026.12.24 年末感謝競走</p><table><tr><td>成績： 31211321①</td></tr><tr><td>選手： 長谷川晴哉</td></tr></table><p>2026.12.15 SG第41回グランプリ</p><p>成績：</p><p>選手：</p><p>2026.12.3 銀行杯</p><p>成績： 46235642</p><p>選手： 松田竜馬</p>'),'2027-01-01')
         self.assertEqual([(x['from'],x['racer'],x['results']) for x in m],[('2026-12-24','長谷川晴哉','31211321[1]'),('2026-12-03','松田竜馬','46235642')])
