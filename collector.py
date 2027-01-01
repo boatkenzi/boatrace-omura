@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from itertools import permutations
 from pathlib import Path
 from urllib.parse import urlencode, urlparse, parse_qs
-import extras, omura, stats
+import ability, extras, omura, stats
 
 JST=timezone(timedelta(hours=9))
 BASE='https://omurakyotei.jp/'
@@ -13,11 +13,12 @@ LANES=set(str(i) for i in range(1,7))
 COMBOS={'-'.join(x) for x in permutations('123456',3)}
 EARLY=('entry','racer_stats','motor_rate','comments','motor_history','motor_previous_evaluation','meeting_results','meeting_st','reporter_prediction','course_last10','course_stats','score_rate')
 LATER=('exhibition_st','entry_order','exhibition_time','lap_time','turn_time','straight_time','tilt','parts','exhibition_weather','start_exhibition_evaluation','odds','result','payout','race_weather')
-# 大村公式だけにある項目。芦屋の ability(能力指数)と qualification_scenarios(得点率早見)は大村公式にない。
+# 大村公式だけにある項目。芦屋の qualification_scenarios(得点率早見)は大村公式にない。
 VENUE_EARLY=('pre_inspection_time','leg_evaluation')
+NATIONAL_EARLY=('ability',)  # 全国公式の期別成績から入れる
 VENUE_LATER=('scratched','expert_prediction','exhibition_rating','latest_comments')
 FREEZE={'comments','score_rate','leg_evaluation'}
-ALL=EARLY+LATER+extras.EXTRA+VENUE_EARLY+VENUE_LATER
+ALL=EARLY+LATER+extras.EXTRA+VENUE_EARLY+NATIONAL_EARLY+VENUE_LATER
 # レース前に出る項目だけを集めるモード。prefetchは前日の先取りで、朝の値で更新できる。
 EARLY_PHASES=('prefetch','morning')
 OK=('verified','derived','backup')
@@ -282,6 +283,18 @@ def meeting_status(page, day):
     venues={q['jcd'][0] for q in dates if q.get('hd')==[day.replace('-','')] and q.get('jcd')}
     return 'held' if '24' in venues else ('not_held' if venues else 'unknown')
 
+def download(page, url):
+    r=page.context.request.get(url,timeout=60000)
+    if not r.ok: raise ValueError(f'HTTP {r.status}')
+    return r.body()
+
+def set_ability(f, index, phase):
+    entry=(f.get('entry') or {}).get('value')
+    if not entry or (f.get('ability') or {}).get('status')=='verified': return
+    if not index: failure(f,['ability'],ability.URL.format('YYMM'),phase,'期別成績を取得できない');return
+    table,url,span=index;v={k:table.get(e['registration']) for k,e in entry.items()}
+    field(f,'ability',v,url,phase,detail=f'全国公式のレーサー期別成績。算出期間 {span}。半年ごとの値で、最近の調子は反映しない',status='verified' if complete(v) else 'partial')
+
 def unfinished(doc, race):
     f=(doc['races'].get(str(race)) or {}).get('fields',{})
     return any((f.get(n) or {}).get('value') is None for n in ('result','payout'))
@@ -314,6 +327,9 @@ def main():
         except Exception as e: print('統計更新失敗:',str(e)[:200])
         try: src=extras.load_sources(a.date)
         except Exception as e: print('追加データ取得失敗:',str(e)[:200])
+        index=None
+        try: index=ability.load(a.date,lambda u:download(page,u))
+        except Exception as e: print('能力指数の取得失敗:',str(e)[:200])
         daily=day_sources(page,a.date,a.phase) if not a.unfinished and (a.phase in EARLY_PHASES or a.phase!='night' and not finished_early(doc,a.race)) else {'points':None,'engines':None,'pre':None,'motors':{}}
         races=[a.race] if a.race else list(range(1,13))
         if a.unfinished: races=[r for r in races if unfinished(doc,r)];print('取り直すレース:',races or 'なし')
@@ -342,6 +358,7 @@ def main():
                     filled=extras.backup_exhibition(rec['fields'],src,race,a.phase,field,st)
                     if filled: print(f'{race}R Open APIで補完:',', '.join(filled))
             except Exception as e: print(f'{race}R 展示の予備: {str(e)[:180]}')
+            set_ability(rec['fields'],index,a.phase)
             try: extras.apply(rec['fields'],race,a.phase,src,venue,history,a.date,field)
             except Exception as e: print(f'{race}R 追加項目: {str(e)[:180]}')
             rec['attempts'].append({'at':now(),'phase':a.phase,'statuses':{k:v['status'] for k,v in new.items()}})

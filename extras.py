@@ -95,7 +95,7 @@ def field_ranks(f):
     spec={'exhibition_time':(val('exhibition_time'),False),'lap_time':(val('lap_time'),False),'turn_time':(val('turn_time'),False),'straight_time':(val('straight_time'),False),
         'national_win':({k:x.get('national_win') for k,x in val('racer_stats').items()},True),'local_win':({k:x.get('local_win') for k,x in val('racer_stats').items()},True),
         'average_st':({k:x.get('average_st') for k,x in val('racer_stats').items()},False),'motor_2rate':({k:x.get('two_rate') for k,x in val('motor_rate').items()},True),
-        'boat_2rate':({k:x.get('boat_2rate') for k,x in val('extra_rates').items()},True),'ability':({k:x.get('index') for k,x in val('ability').items()},True)}
+        'boat_2rate':({k:x.get('boat_2rate') for k,x in val('extra_rates').items()},True),'ability':({k:(x or {}).get('index') for k,x in val('ability').items()},True)}
     return {n:r for n,(v,h) in spec.items() if (r:=rank(v,h))}
 
 def apply(f, race, phase, src, venue, rows, target, field):

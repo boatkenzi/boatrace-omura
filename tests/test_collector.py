@@ -158,6 +158,29 @@ class OmuraPageTests(unittest.TestCase):
         t='<table><tr><th>順位</th><th>登番</th><th>選手名</th><th>前検タイム</th></tr><tr><td>1</td><td>4497</td><td>桑原悠</td><td>6.75</td><td>68</td><td>31.3%</td></tr></table>'
         self.assertEqual(omura.pre_inspection(omura.soup(t))['4497'],{'time':6.75,'motor_no':68.0})
 
+class AbilityTests(unittest.TestCase):
+    def raw(self,end='20261031'):
+        def one(i):
+            b=bytearray(b' '*416);b[0:4]=str(3000+i).encode();b[4:12]='選手名前'.encode('cp932');b[39:41]=b'A1';b[166:174]=b'74007512';b[174:179]=b'20271';b[179:195]=b'20260501'+end.encode();return bytes(b)
+        return b'\r\n'.join(one(i) for i in range(1200))
+    def test_periods(self):
+        import ability
+        self.assertEqual([ability.periods(d) for d in ('2027-01-01','2027-04-30','2027-05-01','2027-11-02')],[['2610','2604'],['2610','2604'],['2704','2610'],['2710','2704']])
+    def test_load_fallback_and_cache(self):
+        import ability,tempfile
+        from unittest import mock
+        def get(u):
+            if '2704' in u: raise ValueError('HTTP 404')
+            return self.raw()
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(ability,'unpack',side_effect=lambda x:x):
+            t,url,span=ability.load('2027-05-03',get,d);self.assertEqual(t['3005'],{'index':75.12,'previous_index':74.0});self.assertIn('2610',url);self.assertEqual(span,'20260501〜20261031')
+            self.assertEqual(ability.load('2027-01-01',None,d)[0]['3005']['index'],75.12)
+        with self.assertRaises(ValueError): ability.parse(self.raw(end='20260430'),'2610')
+    def test_field_and_rank(self):
+        import collector as c,extras
+        f={'entry':{'value':{k:{'registration':str(3000+int(k))} for k in '123456'}}};t={str(3000+i):{'index':50.0+i,'previous_index':None} for i in range(1,6)}
+        c.set_ability(f,(t,'u','s'),'morning');self.assertEqual((f['ability']['status'],f['ability']['value']['6']),('partial',None));self.assertEqual(extras.field_ranks(f)['ability'],{'5':1,'4':2,'3':3,'2':4,'1':5})
+
 class FakePage:
     """URLに応じてテスト用ページを返す。"""
     def goto(self,url,**k): self.url=url
