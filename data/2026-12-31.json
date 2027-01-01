@@ -271,7 +271,6 @@
             "confidence": 70,
             "inner_escape_rate": 70,
             "lane_order_rate": 80,
-            "comment": "インの中島が開幕戦を白星で飾る。高木は前検の感触良かった。中嶋も道中追い上げる",
             "entry": "123/456",
             "marks": {
               "1": {
@@ -1250,10 +1249,8 @@
         "expert_prediction": {
           "status": "verified",
           "value": {
-            "title": "中島がコース有利に",
             "focus": "1ー3=25",
-            "longshot": "なし",
-            "comment": "中ゼロで参戦してきた中島は前回優出2着。流れはよくここも逃げて今シリーズの流れをつかみたい。中嶋は全速で握って。新ペラも問題ない。高木、岡も機力は悪くない。"
+            "longshot": "なし"
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20261231&race=01",
           "collected_at": "2027-01-01T13:56:29+09:00",
@@ -2610,7 +2607,6 @@
             "confidence": 70,
             "inner_escape_rate": 70,
             "lane_order_rate": 70,
-            "comment": "山本が負けないスタート行って先行態勢築く。坪口の差し切りは一考。山口は機力の上積みに期待して",
             "entry": "123/465",
             "marks": {
               "1": {
@@ -3576,10 +3572,8 @@
         "expert_prediction": {
           "status": "verified",
           "value": {
-            "title": "山本が冷静に逃げる",
             "focus": "1ー26ー246",
-            "longshot": "なし",
-            "comment": "スタート展示の並びは5対1。山本は調整途上ながらインなら持たせる動き。坪口は前回優出機をつかみ周回展示はスムーズな動き。山口はA1級の意地見せる。飯山も侮れない。"
+            "longshot": "なし"
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20261231&race=02",
           "collected_at": "2027-01-01T13:57:40+09:00",
@@ -4883,7 +4877,6 @@
             "confidence": 70,
             "inner_escape_rate": 70,
             "lane_order_rate": 40,
-            "comment": "妻鳥が深インを克服して逃走図る。石川が巧腕発揮。下條圏内。田川も機敏に立ち回る",
             "entry": "152/346",
             "marks": {
               "1": {
@@ -5862,10 +5855,8 @@
         "expert_prediction": {
           "status": "verified",
           "value": {
-            "title": "石川が中心も混戦模様",
             "focus": "5ー6=123",
-            "longshot": "6ー125ー125",
-            "comment": "石川の行き足が抜群。展示の行き足があればまくる。下條は近況動きいい30号機を引いた。大外でもワンチャンスある。田川もしぶとい。"
+            "longshot": "6ー125ー125"
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20261231&race=03",
           "collected_at": "2027-01-01T13:58:21+09:00",
@@ -7208,7 +7199,6 @@
             "confidence": 70,
             "inner_escape_rate": 70,
             "lane_order_rate": 80,
-            "comment": "尾崎が枠の利を最大限に生かして押し切る。真庭の差し好勝負。大串、宮地はダッシュ利かせて",
             "entry": "123/456",
             "marks": {
               "1": {
@@ -8187,10 +8177,8 @@
         "expert_prediction": {
           "status": "verified",
           "value": {
-            "title": "尾崎が負けられない",
             "focus": "1ー24ー245",
-            "longshot": "なし",
-            "comment": "強力に出ている選手不在で尾崎がイン優位に。真庭は調整途上で連まで。大串はスリットで少しでものぞけば見せ場作る。宮地も追い上げる。"
+            "longshot": "なし"
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20261231&race=04",
           "collected_at": "2027-01-01T13:59:28+09:00",
@@ -9554,7 +9542,6 @@
             "confidence": 80,
             "inner_escape_rate": 80,
             "lane_order_rate": 60,
-            "comment": "榎が行き足を強化して先手を取る。カド谷川も狙える。穴樋口",
             "entry": "123/465",
             "marks": {
               "1": {
@@ -10520,10 +10507,8 @@
         "expert_prediction": {
           "status": "verified",
           "value": {
-            "title": "榎が1枠を生かす",
             "focus": "1ー6=34",
-            "longshot": "なし",
-            "comment": "中堅ないが榎がスタートばしっと決めてリズムに乗る。樋口が角度良く差して追う。川上、谷川のセンター両者も仕上がりいいだけに侮れない。"
+            "longshot": "なし"
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20261231&race=05",
           "collected_at": "2027-01-01T14:00:12+09:00",
@@ -11852,7 +11837,6 @@
             "confidence": 60,
             "inner_escape_rate": 20,
             "lane_order_rate": 80,
-            "comment": "原田がまくり、まくり差し駆使して攻略。山崎の抜け出し警戒",
             "entry": "123/456",
             "marks": {
               "1": {
@@ -12831,10 +12815,8 @@
         "expert_prediction": {
           "status": "verified",
           "value": {
-            "title": "原田の存在感が際立つ",
             "focus": "3ー2=14",
-            "longshot": "なし",
-            "comment": "原田が圧倒的存在感。スピードは断然で1M自在にさばく。山崎は1億1000万エンジンを味方に逆転を狙う。大久保の63号機も中堅以上ある。西原はスタートどこまで踏み込めるか。"
+            "longshot": "なし"
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20261231&race=06",
           "collected_at": "2027-01-01T14:01:03+09:00",
@@ -14191,7 +14173,6 @@
             "confidence": 80,
             "inner_escape_rate": 80,
             "lane_order_rate": 100,
-            "comment": "大神が進入固定のインで負けられない。まくり差す桑原が強敵",
             "entry": "123/456",
             "marks": {
               "1": {
@@ -15157,10 +15138,8 @@
         "expert_prediction": {
           "status": "verified",
           "value": {
-            "title": "桑原が自在に攻める",
             "focus": "3ー12ー125",
-            "longshot": "なし",
-            "comment": "桑原が地力の違い見せる。ここに入ればエンジンもいい。まくり差し主体の攻撃から突き抜ける。内2艇はスタートで先行したい。岡本も好勝負。"
+            "longshot": "なし"
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20261231&race=07",
           "collected_at": "2027-01-01T14:01:55+09:00",
@@ -16481,7 +16460,6 @@
             "confidence": 80,
             "inner_escape_rate": 80,
             "lane_order_rate": 80,
-            "comment": "百武がインからミスなくレースを運ぶ。白水が機敏に立ち回る",
             "entry": "123/456",
             "marks": {
               "1": {
@@ -17460,10 +17438,8 @@
         "expert_prediction": {
           "status": "verified",
           "value": {
-            "title": "百武が負けられない",
             "focus": "1ー2=45",
-            "longshot": "なし",
-            "comment": "1月から初のA1級となる百武が逃げる。機力も良くスタートに集中する。白水は差しに徹してバック勝負へ。中村、田川もダッシュ利かせて食い込む。"
+            "longshot": "なし"
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20261231&race=08",
           "collected_at": "2027-01-01T15:03:49+09:00",
@@ -19734,7 +19710,6 @@
             "confidence": 80,
             "inner_escape_rate": 80,
             "lane_order_rate": 80,
-            "comment": "池田が他艇の攻めを封じる。森はシャープに差して。嶋田僅差",
             "entry": "123/456",
             "marks": {
               "1": {
@@ -20700,10 +20675,8 @@
         "expert_prediction": {
           "status": "verified",
           "value": {
-            "title": "森が中心も混戦模様",
             "focus": "2ー14ー1345",
-            "longshot": "4ー12ー1235",
-            "comment": "森の12号機は中堅以上のエンジン。イン池田が機力乏しいだけに攻略できる。嶋田は周回展示の動き軽快で連争いへ。中北も強気に握って。"
+            "longshot": "4ー12ー1235"
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20261231&race=09",
           "collected_at": "2027-01-01T14:03:39+09:00",
@@ -22027,7 +22000,6 @@
             "confidence": 90,
             "inner_escape_rate": 90,
             "lane_order_rate": 90,
-            "comment": "石川が的確に仕掛けて1M先マイ決める。樋口は差しに絞って。大久保も連争う",
             "entry": "123/456",
             "marks": {
               "1": {
@@ -23006,10 +22978,8 @@
         "expert_prediction": {
           "status": "verified",
           "value": {
-            "title": "石川が負けられない",
             "focus": "1ー5=346",
-            "longshot": "5ー134ー134",
-            "comment": "石川の前半はスタート遅れが全て。ここは仕切り直しの一戦。スタートに集中だ。動きいい中村が艇団割って追う。大久保、真庭の中枠両者に、坪口も割って入る。"
+            "longshot": "5ー134ー134"
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20261231&race=10",
           "collected_at": "2027-01-01T14:04:20+09:00",
@@ -24433,7 +24403,6 @@
             "confidence": 80,
             "inner_escape_rate": 80,
             "lane_order_rate": 80,
-            "comment": "原田がスリット伸び返して先制ターン。下條が差して肉薄する。桑原も侮れない",
             "entry": "123/456",
             "marks": {
               "1": {
@@ -25408,10 +25377,8 @@
         "expert_prediction": {
           "status": "verified",
           "value": {
-            "title": "原田の押し切り有力",
             "focus": "1ー2=45",
-            "longshot": "2ー145ー145",
-            "comment": "原田は調整途上もインなら堂々押し切る。パワーなら下條だ。前半レースのバックの強烈な足は早くもトップレベル。俊敏に差して逆転狙う。桑原、山口も底力ある。"
+            "longshot": "2ー145ー145"
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20261231&race=11",
           "collected_at": "2027-01-01T14:05:04+09:00",
@@ -26846,7 +26813,6 @@
             "confidence": 80,
             "inner_escape_rate": 80,
             "lane_order_rate": 80,
-            "comment": "山崎がエンジンパワー全開で逃走態勢築く。妻鳥はまくり差し狙って。尾崎粘る",
             "entry": "123/456",
             "marks": {
               "1": {
@@ -27825,10 +27791,8 @@
         "expert_prediction": {
           "status": "verified",
           "value": {
-            "title": "山崎のパワー逃げだ",
             "focus": "1ー35ー235",
-            "longshot": "なし",
-            "comment": "前半6RでV候補の原田を破った山崎の41号機は早くも本物の動き。連勝可能だ。握る妻鳥、まくり差す百武が猛追。尾崎も差しに絞って食い下がる。"
+            "longshot": "なし"
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20261231&race=12",
           "collected_at": "2027-01-01T14:05:49+09:00",

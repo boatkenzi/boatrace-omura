@@ -137,12 +137,11 @@ def section(s, start, stops):
     x=x[i+len(start):];ends=[j for j in (x.find(w) for w in stops) if j>=0]
     return x[:min(ends)] if ends else x
 def prediction(s):
-    """前日予想。買い目は画像で、代替文字がないため読まない。"""
+    """前日予想。買い目は画像で、代替文字がないため読まない。記者の短評は転載できないため保存しない。"""
     x=section(s,'前日予想',('全国コース別成績','枠番別過去10走'));y=compact(x);out={}
     for key,word in (('confidence','本命度'),('inner_escape_rate','イン逃げ率'),('lane_order_rate','進入枠なり率')):
         m=re.search(word+r':?(\d{1,3})%',y);out[key]=int(m[1]) if m else None
     if all(v is None for v in out.values()): raise ValueError('前日予想がない')
-    m=re.search(r'進入枠なり率\s*:?\s*\d+%\s*(.*?)\s*(?:｜|\||IN\s|$)',x);out['comment']=m[1].strip() if m else ''
     for t in s.find_all('table'):
         r=rows_of(t)
         if len(r)==2 and 'スロー' in r[1].get_text() and 'ダッシュ' in r[1].get_text():
@@ -210,7 +209,7 @@ def brackets(x): return {k.strip():v.strip() for k,v in re.findall(r'【(.+?)】
 def live_report(s):
     """記者の直前予想と、その欄に書かれた展示時の気象。"""
     b=brackets(section(s,'記者の直前予想',('6選手のコメント','前日予想')))
-    tip={'title':b.get('見出し',''),'focus':b.get('本命',''),'longshot':b.get('狙い目',''),'comment':b.get('短評','')}
+    tip={'focus':b.get('本命',''),'longshot':b.get('狙い目','')}  # 見出しと短評は転載できないため保存しない
     w={k:b.get(j,'') for k,j in (('weather','天候'),('direction','風向'),('wind','風速'),('wave','波高'),('air_temp','気温'),('water_temp','水温'))}
     if b.get('スタートライン'): w['direction']+=f"({b['スタートライン']})"
     return tip,(w if all(w.values()) else None)

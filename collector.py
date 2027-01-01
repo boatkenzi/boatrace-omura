@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from itertools import permutations
 from pathlib import Path
 from urllib.parse import urlencode, urlparse, parse_qs
-import ability, extras, omura, scoring, stats, wind
+import ability, extras, form, omura, scoring, stats, wind
 
 JST=timezone(timedelta(hours=9))
 BASE='https://omurakyotei.jp/'
@@ -19,8 +19,9 @@ NATIONAL_EARLY=('ability',)  # 全国公式の期別成績から入れる
 WIND=('venue_wind_stats','wind_match')  # 風と波ごとの大村の傾向。wind_matchは展示の風と突き合わせた結果
 SCORE=('qualification_scenarios','qualification_battle')  # 公式の得点率から計算する
 VENUE_LATER=('scratched','expert_prediction','exhibition_rating','latest_comments')
+FORM=('period_stats',)  # 期間ごとのコース別成績
 FREEZE={'comments','score_rate','leg_evaluation'}
-ALL=EARLY+LATER+extras.EXTRA+VENUE_EARLY+NATIONAL_EARLY+SCORE+WIND+VENUE_LATER
+ALL=EARLY+LATER+extras.EXTRA+VENUE_EARLY+NATIONAL_EARLY+SCORE+WIND+FORM+VENUE_LATER
 # レース前に出る項目だけを集めるモード。prefetchは前日の先取りで、朝の値で更新できる。
 EARLY_PHASES=('prefetch','morning')
 OK=('verified','derived','backup')
@@ -148,7 +149,7 @@ def local_race(page, d, day, race, phase, src, daily, done):
         field(d,'entry_order',order,url,phase,detail=note,status=state);field(d,'exhibition_st',starts,url,phase,detail=note,status=state)
         field(d,'start_exhibition_evaluation',{'order':order,'st':starts,'start_type':v['start_type'],'method':'official measured data only; no invented grade'},url,phase,detail=note,status='derived' if whole else 'partial')
         try:
-            tip,w=omura.live_report(s);field(d,'expert_prediction',tip,url,phase,detail='日刊スポーツ記者の直前予想。'+note,status='verified' if tip['focus'] else 'partial')
+            tip,w=omura.live_report(s);field(d,'expert_prediction',tip,url,phase,detail='日刊スポーツ記者の直前予想の買い目だけ(文章は転載できないため保存しない)。'+note,status='verified' if tip['focus'] else 'partial')
             if w: field(d,'exhibition_weather',w,url,phase,detail='直前予想の欄の気象。'+note)
             else: failure(d,['exhibition_weather'],url,phase,'気象がそろわない')
         except Exception as e: failure(d,['expert_prediction','exhibition_weather'],url,phase,e)
@@ -403,7 +404,7 @@ def main():
                     if filled: print(f'{race}R Open APIで補完:',', '.join(filled))
             except Exception as e: print(f'{race}R 展示の予備: {str(e)[:180]}')
             set_ability(rec['fields'],index,a.phase)
-            set_wind(rec['fields'],breeze,a.phase)
+            set_wind(rec['fields'],breeze,a.phase);form.apply(rec['fields'],history,a.date,'24',a.phase,field,failure)
             try: extras.apply(rec['fields'],race,a.phase,src,venue,history,a.date,field)
             except Exception as e: print(f'{race}R 追加項目: {str(e)[:180]}')
             rec['attempts'].append({'at':now(),'phase':a.phase,'statuses':{k:v['status'] for k,v in new.items()}})
