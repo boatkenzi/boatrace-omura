@@ -203,6 +203,7 @@ class ScoringTests(unittest.TestCase):
         with self.assertRaises(ValueError): self.run_it(asof=(4,1))
         with self.assertRaises(ValueError): self.run_it(day=5)
         self.assertIn('目安',self.run_it(day=3,asof=(2,12))[1]['stage'])
+        self.assertEqual({v['label'] for v in self.run_it(day=3,asof=(2,12))[1]['boats'].values()}&{'勝負駆け','届かない','安全圏'},set())
     def test_unknown_title(self):
         self.t[1]='謎の選抜';self.assertFalse(self.run_it()[2])
 

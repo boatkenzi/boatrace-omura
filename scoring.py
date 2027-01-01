@@ -40,5 +40,7 @@ def race_fields(day, race, entries, titles, points, asof, last):
                 worst=max(y['finish'] for y in scen[k] if y['points'] is not None and y['points']>=need)
                 b.update(label='勝負駆け',condition=f'{worst}着以内')
             else: b.update(label='勝負駆け',condition=f'今日の{m}走で合計{need}点')
+        # 最終日より前は翌日以降で挽回できるため、勝負駆けと言い切らない。
+        if not final: b['label']={'安全圏':'今日は線の上を保てる','勝負駆け':'今日の着順しだいで線の上','届かない':'今日中は線に届かない'}.get(b['label'],b['label'])
         battle[k]=b
     return scen,{'stage':'予選最終日' if final else '予選の途中(目安)','border':BORDER,'boats':battle},sure
