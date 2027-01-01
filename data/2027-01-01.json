@@ -7817,8 +7817,8 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T15:07:11+09:00",
-          "phase": "morning",
+          "collected_at": "2027-01-01T18:31:32+09:00",
+          "phase": "live",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
         "racer_techniques": {
@@ -8291,8 +8291,8 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T15:07:11+09:00",
-          "phase": "morning",
+          "collected_at": "2027-01-01T18:31:32+09:00",
+          "phase": "live",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
         "extra_rates": {
@@ -8300,10 +8300,11 @@
           "value": {
             "1": {
               "registration": "4924",
-              "weight": 49.1,
+              "weight": 48.2,
               "motor_no": 45,
               "boat_no": 22,
               "boat_2rate": 28.57,
+              "weight_adjustment": 0,
               "national_3rate": 38.27,
               "local_3rate": 37.4,
               "motor_3rate": 56.1,
@@ -8311,10 +8312,11 @@
             },
             "2": {
               "registration": "4034",
-              "weight": 53.7,
+              "weight": 53.8,
               "motor_no": 60,
               "boat_no": 38,
               "boat_2rate": 39.23,
+              "weight_adjustment": 0,
               "national_3rate": 29.03,
               "local_3rate": 23.81,
               "motor_3rate": 46.97,
@@ -8322,10 +8324,11 @@
             },
             "3": {
               "registration": "4695",
-              "weight": 52.7,
+              "weight": 52.1,
               "motor_no": 27,
               "boat_no": 64,
               "boat_2rate": 41.09,
+              "weight_adjustment": 0,
               "national_3rate": 46.46,
               "local_3rate": 58.23,
               "motor_3rate": 43.17,
@@ -8333,10 +8336,11 @@
             },
             "4": {
               "registration": "5011",
-              "weight": 52.6,
+              "weight": 52.5,
               "motor_no": 62,
               "boat_no": 18,
               "boat_2rate": 25,
+              "weight_adjustment": 0,
               "national_3rate": 35.05,
               "local_3rate": 35.78,
               "motor_3rate": 58.21,
@@ -8344,10 +8348,11 @@
             },
             "5": {
               "registration": "3574",
-              "weight": 52.9,
+              "weight": 52.7,
               "motor_no": 54,
               "boat_no": 79,
               "boat_2rate": 25,
+              "weight_adjustment": 0,
               "national_3rate": 63.3,
               "local_3rate": 58.59,
               "motor_3rate": 47.79,
@@ -8359,6 +8364,7 @@
               "motor_no": 20,
               "boat_no": 75,
               "boat_2rate": 36.07,
+              "weight_adjustment": 0,
               "national_3rate": 54.4,
               "local_3rate": 66.36,
               "motor_3rate": 55.28,
@@ -8366,21 +8372,45 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T15:07:11+09:00",
-          "phase": "morning",
+          "collected_at": "2027-01-01T18:31:32+09:00",
+          "phase": "live",
           "detail": "公式番組表+Open API(非公式)"
         },
         "course_fixed": {
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T15:07:11+09:00",
-          "phase": "morning",
+          "collected_at": "2027-01-01T18:31:32+09:00",
+          "phase": "live",
           "detail": "公式番組表の見出し"
         },
         "field_ranks": {
           "status": "derived",
           "value": {
+            "exhibition_time": {
+              "1": 4,
+              "5": 6,
+              "2": 3,
+              "6": 1,
+              "3": 1,
+              "4": 4
+            },
+            "turn_time": {
+              "1": 5,
+              "5": 3,
+              "2": 4,
+              "6": 2,
+              "3": 1,
+              "4": 6
+            },
+            "straight_time": {
+              "1": 2,
+              "5": 6,
+              "2": 5,
+              "6": 3,
+              "3": 3,
+              "4": 1
+            },
             "national_win": {
               "1": 4,
               "2": 6,
@@ -8431,25 +8461,31 @@
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T15:07:11+09:00",
-          "phase": "morning",
+          "collected_at": "2027-01-01T18:31:32+09:00",
+          "phase": "live",
           "detail": "6艇内の順位。同じ値は同順位"
         },
         "stabilizer": {
-          "status": "missing",
-          "value": null,
-          "source": "",
-          "collected_at": "2027-01-01T13:34:59+09:00",
-          "phase": "morning",
-          "detail": "元データ未取得"
+          "status": "verified",
+          "value": true,
+          "source": "https://www.boatrace.jp/owpc/pc/race/beforeinfo?hd=20270101&jcd=24&rno=3",
+          "collected_at": "2027-01-01T18:31:32+09:00",
+          "phase": "live",
+          "detail": "全国公式の直前情報に「安定板使用」の表示があるか"
         },
         "new_propeller": {
-          "status": "missing",
-          "value": null,
-          "source": "",
-          "collected_at": "2027-01-01T13:34:59+09:00",
-          "phase": "morning",
-          "detail": "元データ未取得"
+          "status": "verified",
+          "value": {
+            "1": false,
+            "2": false,
+            "3": false,
+            "4": false,
+            "5": false,
+            "6": false
+          },
+          "source": "https://www.boatrace.jp/owpc/pc/race/beforeinfo?hd=20270101&jcd=24&rno=3",
+          "collected_at": "2027-01-01T18:31:32+09:00",
+          "phase": "live"
         },
         "ability": {
           "status": "verified",
@@ -8681,9 +8717,9 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
-          "collected_at": "2027-01-01T15:09:10+09:00",
-          "phase": "morning",
-          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。このレースだけを足した得点率"
+          "collected_at": "2027-01-01T18:31:34+09:00",
+          "phase": "live",
+          "detail": "2日目2レースまでの公式得点率から計算。種別 予選。このレースだけを足した得点率"
         },
         "qualification_battle": {
           "status": "derived",
@@ -8693,7 +8729,7 @@
             "boats": {
               "1": {
                 "rate": 3.0,
-                "rank": 34.0,
+                "rank": 35.0,
                 "races_left_today": [
                   3,
                   9
@@ -8705,7 +8741,7 @@
               },
               "2": {
                 "rate": 6.0,
-                "rank": 22.0,
+                "rank": 23.0,
                 "races_left_today": [
                   3,
                   10
@@ -8717,7 +8753,7 @@
               },
               "3": {
                 "rate": 6.0,
-                "rank": 16.0,
+                "rank": 17.0,
                 "races_left_today": [
                   3,
                   11
@@ -8729,7 +8765,7 @@
               },
               "4": {
                 "rate": 6.0,
-                "rank": 21.0,
+                "rank": 22.0,
                 "races_left_today": [
                   3,
                   7
@@ -8766,9 +8802,9 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
-          "collected_at": "2027-01-01T15:09:10+09:00",
-          "phase": "morning",
-          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。18位を準優の線とみなす。線は他の選手の結果で動く"
+          "collected_at": "2027-01-01T18:31:34+09:00",
+          "phase": "live",
+          "detail": "2日目2レースまでの公式得点率から計算。種別 予選。18位を準優の線とみなす。線は他の選手の結果で動く"
         },
         "venue_wind_stats": {
           "status": "derived",
@@ -9516,17 +9552,919 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T15:07:11+09:00",
-          "phase": "morning",
+          "collected_at": "2027-01-01T18:31:32+09:00",
+          "phase": "live",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日。風と波は各レースの公式記録"
         },
         "wind_match": {
+          "status": "derived",
+          "value": {
+            "wind": "北西 6m",
+            "relation": "左横風",
+            "condition": "風向き:左横風",
+            "races": 490,
+            "win_rates": {
+              "1": 59.8,
+              "2": 12.0,
+              "3": 11.0,
+              "4": 10.8,
+              "5": 5.3,
+              "6": 1.0
+            },
+            "course1_range": [
+              55.4,
+              64.0
+            ],
+            "techniques": {
+              "逃げ": 57.1,
+              "差し": 10.2,
+              "まくり": 12.7,
+              "まくり差し": 12.9,
+              "抜き": 5.7,
+              "恵まれ": 1.4
+            },
+            "course1_overall": 61.7,
+            "course1_difference": -1.9,
+            "verdict": "全体と変わらない"
+          },
+          "source": "https://www1.mbrace.or.jp/od2/",
+          "collected_at": "2027-01-01T18:31:32+09:00",
+          "phase": "live",
+          "detail": "展示時の風(レース中の風ではない)に合う過去の傾向。course1_range は1コース1着率の95%区間"
+        },
+        "scratched": {
+          "status": "verified",
+          "value": [],
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "直前情報 18:22 更新"
+        },
+        "exhibition_time": {
+          "status": "verified",
+          "value": {
+            "1": 6.92,
+            "5": 6.99,
+            "2": 6.9,
+            "6": 6.86,
+            "3": 6.86,
+            "4": 6.92
+          },
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "直前情報 18:22 更新"
+        },
+        "lap_time": {
+          "status": "partial",
+          "value": {
+            "1": null,
+            "5": null,
+            "2": null,
+            "6": null,
+            "3": null,
+            "4": null
+          },
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "直前情報 18:22 更新"
+        },
+        "turn_time": {
+          "status": "verified",
+          "value": {
+            "1": 6.5,
+            "5": 6.4,
+            "2": 6.43,
+            "6": 6.2,
+            "3": 6.13,
+            "4": 6.57
+          },
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "直前情報 18:22 更新"
+        },
+        "straight_time": {
+          "status": "verified",
+          "value": {
+            "1": 7.3,
+            "5": 7.4,
+            "2": 7.37,
+            "6": 7.33,
+            "3": 7.33,
+            "4": 7.27
+          },
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "直前情報 18:22 更新"
+        },
+        "tilt": {
+          "status": "verified",
+          "value": {
+            "1": 0.0,
+            "5": -0.5,
+            "2": -0.5,
+            "6": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          },
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "直前情報 18:22 更新"
+        },
+        "parts": {
+          "status": "verified",
+          "value": {
+            "1": "公式欄空白",
+            "5": "公式欄空白",
+            "2": "公式欄空白",
+            "6": "公式欄空白",
+            "3": "公式欄空白",
+            "4": "公式欄空白"
+          },
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "直前情報 18:22 更新"
+        },
+        "exhibition_rating": {
+          "status": "verified",
+          "value": {
+            "1": 4.0,
+            "5": 5.0,
+            "2": 3.0,
+            "6": 6.0,
+            "3": 4.0,
+            "4": 5.0
+          },
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "直前情報 18:22 更新"
+        },
+        "entry_order": {
+          "status": "verified",
+          "value": [
+            "1",
+            "5",
+            "2",
+            "6",
+            "3",
+            "4"
+          ],
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "直前情報 18:22 更新"
+        },
+        "exhibition_st": {
+          "status": "verified",
+          "value": {
+            "1": 0.18,
+            "5": "F.01",
+            "2": 0.01,
+            "6": "F.04",
+            "3": "F.07",
+            "4": "F.15"
+          },
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "直前情報 18:22 更新"
+        },
+        "start_exhibition_evaluation": {
+          "status": "derived",
+          "value": {
+            "order": [
+              "1",
+              "5",
+              "2",
+              "6",
+              "3",
+              "4"
+            ],
+            "st": {
+              "1": 0.18,
+              "5": "F.01",
+              "2": 0.01,
+              "6": "F.04",
+              "3": "F.07",
+              "4": "F.15"
+            },
+            "start_type": {
+              "1": "S",
+              "5": "S",
+              "2": "S",
+              "6": "S",
+              "3": "D",
+              "4": "D"
+            },
+            "method": "official measured data only; no invented grade"
+          },
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "直前情報 18:22 更新"
+        },
+        "expert_prediction": {
+          "status": "verified",
+          "value": {
+            "focus": "5ー6=123",
+            "longshot": "6ー5=123"
+          },
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "日刊スポーツ記者の直前予想の買い目だけ(文章は転載できないため保存しない)。直前情報 18:22 更新"
+        },
+        "exhibition_weather": {
+          "status": "verified",
+          "value": {
+            "weather": "晴れ",
+            "direction": "北西(左横風)",
+            "wind": "6M ※安定板使用・周回短縮 ※周回変更のため、1周タイムの計測はありません",
+            "wave": "5センチ",
+            "air_temp": "4度",
+            "water_temp": "12度"
+          },
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "直前予想の欄の気象。直前情報 18:22 更新"
+        },
+        "latest_comments": {
           "status": "missing",
           "value": null,
+          "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:48+09:00",
+          "phase": "live",
+          "detail": "更新待ち: 当日コメント"
+        },
+        "result": {
+          "status": "missing",
+          "value": null,
+          "source": "https://omurakyotei.jp/yosou/kekka.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:52+09:00",
+          "phase": "live",
+          "detail": "レース番号を確認できない"
+        },
+        "payout": {
+          "status": "missing",
+          "value": null,
+          "source": "https://omurakyotei.jp/yosou/kekka.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:52+09:00",
+          "phase": "live",
+          "detail": "レース番号を確認できない"
+        },
+        "race_weather": {
+          "status": "missing",
+          "value": null,
+          "source": "https://omurakyotei.jp/yosou/kekka.php?day=20270101&race=03",
+          "collected_at": "2027-01-01T18:30:52+09:00",
+          "phase": "live",
+          "detail": "レース番号を確認できない"
+        },
+        "odds": {
+          "status": "verified",
+          "value": {
+            "type": "snapshot",
+            "combinations": {
+              "1-2-3": 128.4,
+              "2-1-3": 259.3,
+              "3-1-2": 163.8,
+              "4-1-2": 675.3,
+              "5-1-2": 131.2,
+              "6-1-2": 107.5,
+              "1-2-4": 248.3,
+              "2-1-4": 469.3,
+              "3-1-4": 175.6,
+              "4-1-3": 450.7,
+              "5-1-3": 85.3,
+              "6-1-3": 50.2,
+              "1-2-5": 163.0,
+              "2-1-5": 332.2,
+              "3-1-5": 87.9,
+              "4-1-5": 588.0,
+              "5-1-4": 225.3,
+              "6-1-4": 137.1,
+              "1-2-6": 149.5,
+              "2-1-6": 272.4,
+              "3-1-6": 92.5,
+              "4-1-6": 467.2,
+              "5-1-6": 46.9,
+              "6-1-5": 36.0,
+              "1-3-2": 126.7,
+              "2-3-1": 307.2,
+              "3-2-1": 198.2,
+              "4-2-1": 938.6,
+              "5-2-1": 171.3,
+              "6-2-1": 149.9,
+              "1-3-4": 134.0,
+              "2-3-4": 407.6,
+              "3-2-4": 311.4,
+              "4-2-3": 799.3,
+              "5-2-3": 111.5,
+              "6-2-3": 73.3,
+              "1-3-5": 65.0,
+              "2-3-5": 236.8,
+              "3-2-5": 186.3,
+              "4-2-5": 885.8,
+              "5-2-4": 229.9,
+              "6-2-4": 148.7,
+              "1-3-6": 58.8,
+              "2-3-6": 201.2,
+              "3-2-6": 195.6,
+              "4-2-6": 657.9,
+              "5-2-6": 49.0,
+              "6-2-5": 52.4,
+              "1-4-2": 311.9,
+              "2-4-1": 825.1,
+              "3-4-1": 305.4,
+              "4-3-1": 471.5,
+              "5-3-1": 98.0,
+              "6-3-1": 41.3,
+              "1-4-3": 225.1,
+              "2-4-3": 603.6,
+              "3-4-2": 455.7,
+              "4-3-2": 787.0,
+              "5-3-2": 106.7,
+              "6-3-2": 45.0,
+              "1-4-5": 330.5,
+              "2-4-5": 670.9,
+              "3-4-5": 221.4,
+              "4-3-5": 483.7,
+              "5-3-4": 134.0,
+              "6-3-4": 32.2,
+              "1-4-6": 240.1,
+              "2-4-6": 416.7,
+              "3-4-6": 127.3,
+              "4-3-6": 255.7,
+              "5-3-6": 25.8,
+              "6-3-5": 14.6,
+              "1-5-2": 135.7,
+              "2-5-1": 354.6,
+              "3-5-1": 118.6,
+              "4-5-1": 673.1,
+              "5-4-1": 444.8,
+              "6-4-1": 181.4,
+              "1-5-3": 78.0,
+              "2-5-3": 217.2,
+              "3-5-2": 134.7,
+              "4-5-2": 842.1,
+              "5-4-2": 444.8,
+              "6-4-2": 178.8,
+              "1-5-4": 231.4,
+              "2-5-4": 470.4,
+              "3-5-4": 172.8,
+              "4-5-3": 550.0,
+              "5-4-3": 269.9,
+              "6-4-3": 74.4,
+              "1-5-6": 40.4,
+              "2-5-6": 101.3,
+              "3-5-6": 32.7,
+              "4-5-6": 266.4,
+              "5-4-6": 140.3,
+              "6-4-5": 72.4,
+              "1-6-2": 132.2,
+              "2-6-1": 252.9,
+              "3-6-1": 79.2,
+              "4-6-1": 468.2,
+              "5-6-1": 26.0,
+              "6-5-1": 24.8,
+              "1-6-3": 64.1,
+              "2-6-3": 141.8,
+              "3-6-2": 103.5,
+              "4-6-2": 505.2,
+              "5-6-2": 26.8,
+              "6-5-2": 29.9,
+              "1-6-4": 161.2,
+              "2-6-4": 234.6,
+              "3-6-4": 87.5,
+              "4-6-3": 241.6,
+              "5-6-3": 12.4,
+              "6-5-3": 11.6,
+              "1-6-5": 43.8,
+              "2-6-5": 92.3,
+              "3-6-5": 29.5,
+              "4-6-5": 255.4,
+              "5-6-4": 38.8,
+              "6-5-4": 32.0
+            }
+          },
+          "source": "https://www.boatrace.jp/owpc/pc/race/odds3t?hd=20270101&jcd=24&rno=3",
+          "collected_at": "2027-01-01T18:31:13+09:00",
+          "phase": "live",
+          "detail": "全国公式補助。取得時点を記録"
+        },
+        "odds_before": {
+          "status": "verified",
+          "value": {
+            "type": "snapshot",
+            "combinations": {
+              "1-2-3": 128.4,
+              "2-1-3": 259.3,
+              "3-1-2": 163.8,
+              "4-1-2": 675.3,
+              "5-1-2": 131.2,
+              "6-1-2": 107.5,
+              "1-2-4": 248.3,
+              "2-1-4": 469.3,
+              "3-1-4": 175.6,
+              "4-1-3": 450.7,
+              "5-1-3": 85.3,
+              "6-1-3": 50.2,
+              "1-2-5": 163.0,
+              "2-1-5": 332.2,
+              "3-1-5": 87.9,
+              "4-1-5": 588.0,
+              "5-1-4": 225.3,
+              "6-1-4": 137.1,
+              "1-2-6": 149.5,
+              "2-1-6": 272.4,
+              "3-1-6": 92.5,
+              "4-1-6": 467.2,
+              "5-1-6": 46.9,
+              "6-1-5": 36.0,
+              "1-3-2": 126.7,
+              "2-3-1": 307.2,
+              "3-2-1": 198.2,
+              "4-2-1": 938.6,
+              "5-2-1": 171.3,
+              "6-2-1": 149.9,
+              "1-3-4": 134.0,
+              "2-3-4": 407.6,
+              "3-2-4": 311.4,
+              "4-2-3": 799.3,
+              "5-2-3": 111.5,
+              "6-2-3": 73.3,
+              "1-3-5": 65.0,
+              "2-3-5": 236.8,
+              "3-2-5": 186.3,
+              "4-2-5": 885.8,
+              "5-2-4": 229.9,
+              "6-2-4": 148.7,
+              "1-3-6": 58.8,
+              "2-3-6": 201.2,
+              "3-2-6": 195.6,
+              "4-2-6": 657.9,
+              "5-2-6": 49.0,
+              "6-2-5": 52.4,
+              "1-4-2": 311.9,
+              "2-4-1": 825.1,
+              "3-4-1": 305.4,
+              "4-3-1": 471.5,
+              "5-3-1": 98.0,
+              "6-3-1": 41.3,
+              "1-4-3": 225.1,
+              "2-4-3": 603.6,
+              "3-4-2": 455.7,
+              "4-3-2": 787.0,
+              "5-3-2": 106.7,
+              "6-3-2": 45.0,
+              "1-4-5": 330.5,
+              "2-4-5": 670.9,
+              "3-4-5": 221.4,
+              "4-3-5": 483.7,
+              "5-3-4": 134.0,
+              "6-3-4": 32.2,
+              "1-4-6": 240.1,
+              "2-4-6": 416.7,
+              "3-4-6": 127.3,
+              "4-3-6": 255.7,
+              "5-3-6": 25.8,
+              "6-3-5": 14.6,
+              "1-5-2": 135.7,
+              "2-5-1": 354.6,
+              "3-5-1": 118.6,
+              "4-5-1": 673.1,
+              "5-4-1": 444.8,
+              "6-4-1": 181.4,
+              "1-5-3": 78.0,
+              "2-5-3": 217.2,
+              "3-5-2": 134.7,
+              "4-5-2": 842.1,
+              "5-4-2": 444.8,
+              "6-4-2": 178.8,
+              "1-5-4": 231.4,
+              "2-5-4": 470.4,
+              "3-5-4": 172.8,
+              "4-5-3": 550.0,
+              "5-4-3": 269.9,
+              "6-4-3": 74.4,
+              "1-5-6": 40.4,
+              "2-5-6": 101.3,
+              "3-5-6": 32.7,
+              "4-5-6": 266.4,
+              "5-4-6": 140.3,
+              "6-4-5": 72.4,
+              "1-6-2": 132.2,
+              "2-6-1": 252.9,
+              "3-6-1": 79.2,
+              "4-6-1": 468.2,
+              "5-6-1": 26.0,
+              "6-5-1": 24.8,
+              "1-6-3": 64.1,
+              "2-6-3": 141.8,
+              "3-6-2": 103.5,
+              "4-6-2": 505.2,
+              "5-6-2": 26.8,
+              "6-5-2": 29.9,
+              "1-6-4": 161.2,
+              "2-6-4": 234.6,
+              "3-6-4": 87.5,
+              "4-6-3": 241.6,
+              "5-6-3": 12.4,
+              "6-5-3": 11.6,
+              "1-6-5": 43.8,
+              "2-6-5": 92.3,
+              "3-6-5": 29.5,
+              "4-6-5": 255.4,
+              "5-6-4": 38.8,
+              "6-5-4": 32.0
+            }
+          },
+          "source": "https://www.boatrace.jp/owpc/pc/race/odds3t?hd=20270101&jcd=24&rno=3",
+          "collected_at": "2027-01-01T18:31:13+09:00",
+          "phase": "live",
+          "detail": "全国公式補助。取得時点を記録"
+        },
+        "period_stats": {
+          "status": "derived",
+          "value": {
+            "1": {
+              "course": 1,
+              "1か月": {
+                "starts": 0,
+                "fl": 0,
+                "win_rate": null,
+                "top2_rate": null,
+                "top3_rate": null,
+                "average_st": null,
+                "st_rank": null,
+                "escape_rate": null,
+                "lost_to": {}
+              },
+              "3か月": {
+                "starts": 3,
+                "fl": 0,
+                "win_rate": 66.7,
+                "top2_rate": 66.7,
+                "top3_rate": 100.0,
+                "average_st": 0.267,
+                "st_rank": 3.0,
+                "escape_rate": 66.7,
+                "lost_to": {
+                  "差し": 33.3
+                }
+              },
+              "6か月": {
+                "starts": 10,
+                "fl": 0,
+                "win_rate": 40.0,
+                "top2_rate": 60.0,
+                "top3_rate": 80.0,
+                "average_st": 0.209,
+                "st_rank": 3.4,
+                "escape_rate": 30.0,
+                "lost_to": {
+                  "差し": 30.0,
+                  "まくり": 20.0,
+                  "まくり差し": 10.0
+                }
+              },
+              "1年": {
+                "starts": 26,
+                "fl": 0,
+                "win_rate": 30.8,
+                "top2_rate": 46.2,
+                "top3_rate": 69.2,
+                "average_st": 0.188,
+                "st_rank": 3.46,
+                "escape_rate": 26.9,
+                "lost_to": {
+                  "差し": 26.9,
+                  "まくり": 30.8,
+                  "まくり差し": 7.7
+                }
+              },
+              "当地1年": {
+                "starts": 6,
+                "fl": 0,
+                "win_rate": 33.3,
+                "top2_rate": 83.3,
+                "top3_rate": 100.0,
+                "average_st": 0.168,
+                "st_rank": 3.83,
+                "escape_rate": 33.3,
+                "lost_to": {
+                  "差し": 33.3,
+                  "まくり": 16.7
+                }
+              }
+            },
+            "2": {
+              "course": 3,
+              "1か月": {
+                "starts": 0,
+                "fl": 0,
+                "win_rate": null,
+                "top2_rate": null,
+                "top3_rate": null,
+                "average_st": null,
+                "st_rank": null,
+                "won_by": {}
+              },
+              "3か月": {
+                "starts": 6,
+                "fl": 1,
+                "win_rate": 16.7,
+                "top2_rate": 33.3,
+                "top3_rate": 33.3,
+                "average_st": 0.197,
+                "st_rank": 4.17,
+                "won_by": {
+                  "まくり": 16.7
+                }
+              },
+              "6か月": {
+                "starts": 15,
+                "fl": 1,
+                "win_rate": 6.7,
+                "top2_rate": 20.0,
+                "top3_rate": 26.7,
+                "average_st": 0.178,
+                "st_rank": 3.73,
+                "won_by": {
+                  "まくり": 6.7
+                }
+              },
+              "1年": {
+                "starts": 38,
+                "fl": 1,
+                "win_rate": 2.6,
+                "top2_rate": 15.8,
+                "top3_rate": 23.7,
+                "average_st": 0.198,
+                "st_rank": 3.79,
+                "won_by": {
+                  "まくり": 2.6
+                }
+              },
+              "当地1年": {
+                "starts": 0,
+                "fl": 0,
+                "win_rate": null,
+                "top2_rate": null,
+                "top3_rate": null,
+                "average_st": null,
+                "st_rank": null,
+                "won_by": {}
+              }
+            },
+            "3": {
+              "course": 5,
+              "1か月": {
+                "starts": 3,
+                "fl": 0,
+                "win_rate": 0.0,
+                "top2_rate": 0.0,
+                "top3_rate": 0.0,
+                "average_st": 0.123,
+                "st_rank": 3.0,
+                "won_by": {}
+              },
+              "3か月": {
+                "starts": 12,
+                "fl": 0,
+                "win_rate": 0.0,
+                "top2_rate": 0.0,
+                "top3_rate": 16.7,
+                "average_st": 0.133,
+                "st_rank": 3.08,
+                "won_by": {}
+              },
+              "6か月": {
+                "starts": 23,
+                "fl": 0,
+                "win_rate": 0.0,
+                "top2_rate": 4.3,
+                "top3_rate": 26.1,
+                "average_st": 0.132,
+                "st_rank": 3.09,
+                "won_by": {}
+              },
+              "1年": {
+                "starts": 43,
+                "fl": 0,
+                "win_rate": 4.7,
+                "top2_rate": 11.6,
+                "top3_rate": 25.6,
+                "average_st": 0.141,
+                "st_rank": 3.37,
+                "won_by": {
+                  "まくり差し": 4.7
+                }
+              },
+              "当地1年": {
+                "starts": 10,
+                "fl": 0,
+                "win_rate": 10.0,
+                "top2_rate": 20.0,
+                "top3_rate": 20.0,
+                "average_st": 0.146,
+                "st_rank": 3.7,
+                "won_by": {
+                  "まくり差し": 10.0
+                }
+              }
+            },
+            "4": {
+              "course": 6,
+              "1か月": {
+                "starts": 1,
+                "fl": 0,
+                "win_rate": 0.0,
+                "top2_rate": 0.0,
+                "top3_rate": 0.0,
+                "average_st": 0.21,
+                "st_rank": 4.0,
+                "won_by": {}
+              },
+              "3か月": {
+                "starts": 6,
+                "fl": 0,
+                "win_rate": 0.0,
+                "top2_rate": 16.7,
+                "top3_rate": 16.7,
+                "average_st": 0.177,
+                "st_rank": 4.0,
+                "won_by": {}
+              },
+              "6か月": {
+                "starts": 19,
+                "fl": 0,
+                "win_rate": 0.0,
+                "top2_rate": 10.5,
+                "top3_rate": 26.3,
+                "average_st": 0.159,
+                "st_rank": 3.79,
+                "won_by": {}
+              },
+              "1年": {
+                "starts": 32,
+                "fl": 0,
+                "win_rate": 0.0,
+                "top2_rate": 9.4,
+                "top3_rate": 18.8,
+                "average_st": 0.164,
+                "st_rank": 3.94,
+                "won_by": {}
+              },
+              "当地1年": {
+                "starts": 9,
+                "fl": 0,
+                "win_rate": 0.0,
+                "top2_rate": 11.1,
+                "top3_rate": 22.2,
+                "average_st": 0.16,
+                "st_rank": 3.89,
+                "won_by": {}
+              }
+            },
+            "5": {
+              "course": 2,
+              "1か月": {
+                "starts": 5,
+                "fl": 0,
+                "win_rate": 0.0,
+                "top2_rate": 40.0,
+                "top3_rate": 40.0,
+                "average_st": 0.138,
+                "st_rank": 1.6,
+                "won_by": {},
+                "let_inner_escape_rate": 80.0
+              },
+              "3か月": {
+                "starts": 28,
+                "fl": 0,
+                "win_rate": 10.7,
+                "top2_rate": 25.0,
+                "top3_rate": 46.4,
+                "average_st": 0.176,
+                "st_rank": 3.07,
+                "won_by": {
+                  "差し": 3.6,
+                  "まくり": 7.1
+                },
+                "let_inner_escape_rate": 60.7
+              },
+              "6か月": {
+                "starts": 63,
+                "fl": 0,
+                "win_rate": 12.7,
+                "top2_rate": 34.9,
+                "top3_rate": 54.0,
+                "average_st": 0.169,
+                "st_rank": 3.21,
+                "won_by": {
+                  "差し": 6.3,
+                  "まくり": 6.3
+                },
+                "let_inner_escape_rate": 65.1
+              },
+              "1年": {
+                "starts": 123,
+                "fl": 0,
+                "win_rate": 11.4,
+                "top2_rate": 39.0,
+                "top3_rate": 56.1,
+                "average_st": 0.164,
+                "st_rank": 3.07,
+                "won_by": {
+                  "差し": 4.9,
+                  "まくり": 6.5
+                },
+                "let_inner_escape_rate": 57.7
+              },
+              "当地1年": {
+                "starts": 16,
+                "fl": 0,
+                "win_rate": 0.0,
+                "top2_rate": 18.8,
+                "top3_rate": 37.5,
+                "average_st": 0.189,
+                "st_rank": 3.81,
+                "won_by": {},
+                "let_inner_escape_rate": 56.2
+              }
+            },
+            "6": {
+              "course": 4,
+              "1か月": {
+                "starts": 2,
+                "fl": 0,
+                "win_rate": 0.0,
+                "top2_rate": 0.0,
+                "top3_rate": 50.0,
+                "average_st": 0.14,
+                "st_rank": 3.0,
+                "won_by": {}
+              },
+              "3か月": {
+                "starts": 16,
+                "fl": 0,
+                "win_rate": 6.2,
+                "top2_rate": 25.0,
+                "top3_rate": 62.5,
+                "average_st": 0.126,
+                "st_rank": 2.38,
+                "won_by": {
+                  "まくり": 6.2
+                }
+              },
+              "6か月": {
+                "starts": 30,
+                "fl": 0,
+                "win_rate": 6.7,
+                "top2_rate": 16.7,
+                "top3_rate": 50.0,
+                "average_st": 0.113,
+                "st_rank": 2.37,
+                "won_by": {
+                  "まくり": 6.7
+                }
+              },
+              "1年": {
+                "starts": 51,
+                "fl": 0,
+                "win_rate": 9.8,
+                "top2_rate": 27.5,
+                "top3_rate": 54.9,
+                "average_st": 0.115,
+                "st_rank": 2.41,
+                "won_by": {
+                  "まくり": 9.8
+                }
+              },
+              "当地1年": {
+                "starts": 5,
+                "fl": 0,
+                "win_rate": 0.0,
+                "top2_rate": 20.0,
+                "top3_rate": 60.0,
+                "average_st": 0.106,
+                "st_rank": 2.4,
+                "won_by": {}
+              }
+            }
+          },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T15:07:11+09:00",
-          "phase": "morning",
-          "detail": "展示前のため未確定"
+          "collected_at": "2027-01-01T18:31:32+09:00",
+          "phase": "live",
+          "detail": "公式競走成績から自作集計。展示の進入と同じコースでの成績。率の分母は starts(F・Lを除く)。starts が少ない期間は参考程度"
         }
       },
       "attempts": [
@@ -9649,32 +10587,42 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T18:31:32+09:00",
+          "phase": "live",
+          "statuses": {
+            "scratched": "verified",
+            "exhibition_time": "verified",
+            "lap_time": "partial",
+            "turn_time": "verified",
+            "straight_time": "verified",
+            "tilt": "verified",
+            "parts": "verified",
+            "exhibition_rating": "verified",
+            "entry_order": "verified",
+            "exhibition_st": "verified",
+            "start_exhibition_evaluation": "derived",
+            "expert_prediction": "verified",
+            "exhibition_weather": "verified",
+            "latest_comments": "missing",
+            "result": "missing",
+            "payout": "missing",
+            "race_weather": "missing",
+            "odds": "verified",
+            "stabilizer": "verified",
+            "new_propeller": "verified"
+          }
         }
       ],
       "missing": [
-        "exhibition_st",
-        "entry_order",
-        "exhibition_time",
         "lap_time",
-        "turn_time",
-        "straight_time",
-        "tilt",
-        "parts",
-        "exhibition_weather",
-        "start_exhibition_evaluation",
-        "odds",
         "result",
         "payout",
         "race_weather",
-        "stabilizer",
-        "new_propeller",
-        "wind_match",
-        "scratched",
-        "expert_prediction",
-        "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.4773
+      "missing_rate": 0.1111
     },
     "4": {
       "fields": {
@@ -37456,5 +38404,5 @@
     }
   },
   "meeting_status": "held",
-  "updated_at": "2027-01-01T17:14:41+09:00"
+  "updated_at": "2027-01-01T18:31:32+09:00"
 }
