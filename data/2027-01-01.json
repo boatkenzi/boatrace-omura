@@ -65,7 +65,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T14:23:34+09:00",
+          "collected_at": "2027-01-01T14:29:54+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -128,7 +128,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T14:23:34+09:00",
+          "collected_at": "2027-01-01T14:29:54+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -161,7 +161,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T14:23:34+09:00",
+          "collected_at": "2027-01-01T14:29:54+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -237,7 +237,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T14:23:34+09:00",
+          "collected_at": "2027-01-01T14:29:54+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -264,7 +264,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T14:23:34+09:00",
+          "collected_at": "2027-01-01T14:29:54+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -363,7 +363,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T14:23:34+09:00",
+          "collected_at": "2027-01-01T14:29:54+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -456,7 +456,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T14:23:34+09:00",
+          "collected_at": "2027-01-01T14:29:54+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -861,7 +861,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=01",
-          "collected_at": "2027-01-01T14:23:34+09:00",
+          "collected_at": "2027-01-01T14:29:54+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -951,7 +951,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T14:23:34+09:00",
+          "collected_at": "2027-01-01T14:29:54+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -984,7 +984,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T14:23:34+09:00",
+          "collected_at": "2027-01-01T14:29:54+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -1130,7 +1130,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T14:23:43+09:00",
+          "collected_at": "2027-01-01T14:30:01+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -1224,7 +1224,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:23:43+09:00",
+          "collected_at": "2027-01-01T14:30:01+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -1652,7 +1652,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:23:43+09:00",
+          "collected_at": "2027-01-01T14:30:01+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -1727,7 +1727,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T14:23:43+09:00",
+          "collected_at": "2027-01-01T14:30:01+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -1735,7 +1735,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:23:43+09:00",
+          "collected_at": "2027-01-01T14:30:01+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -1791,7 +1791,7 @@
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T14:23:43+09:00",
+          "collected_at": "2027-01-01T14:30:01+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -1843,6 +1843,291 @@
           "collected_at": "2027-01-01T14:23:43+09:00",
           "phase": "morning",
           "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
+        },
+        "qualification_scenarios": {
+          "status": "derived",
+          "value": {
+            "1": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 7.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 6.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 5.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 3.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 2.5
+              }
+            ],
+            "2": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 5.5
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 4.5
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 3.5
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 2.5
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 1.5
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 1.0
+              }
+            ],
+            "3": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 6.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 5.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 4.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 3.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 2.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 1.5
+              }
+            ],
+            "4": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 8.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.5
+              }
+            ],
+            "5": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 4.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 3.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 3.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 2.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 1.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 1.33
+              }
+            ],
+            "6": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 8.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 6.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 5.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 5.0
+              }
+            ]
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。このレースだけを足した得点率"
+        },
+        "qualification_battle": {
+          "status": "derived",
+          "value": {
+            "stage": "予選の途中(目安)",
+            "border": 18,
+            "boats": {
+              "1": {
+                "rate": 4.0,
+                "rank": 31.0,
+                "races_left_today": [
+                  1,
+                  10
+                ],
+                "border_rate": 6.0,
+                "needed_points": 14,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計14点"
+              },
+              "2": {
+                "rate": 1.0,
+                "rank": 43.0,
+                "races_left_today": [
+                  1,
+                  7
+                ],
+                "border_rate": 6.0,
+                "needed_points": 17,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計17点"
+              },
+              "3": {
+                "rate": 2.0,
+                "rank": 38.0,
+                "races_left_today": [
+                  1,
+                  11
+                ],
+                "border_rate": 6.0,
+                "needed_points": 16,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計16点"
+              },
+              "4": {
+                "rate": 6.0,
+                "rank": 20.0,
+                "races_left_today": [
+                  1,
+                  8
+                ],
+                "border_rate": 6.0,
+                "needed_points": 12,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計12点"
+              },
+              "5": {
+                "rate": 1.5,
+                "rank": 41.0,
+                "races_left_today": [
+                  1,
+                  6
+                ],
+                "border_rate": 6.0,
+                "needed_points": 21,
+                "label": "届かない",
+                "condition": "今日すべて1着でも届かない"
+              },
+              "6": {
+                "rate": 7.0,
+                "rank": 12.0,
+                "races_left_today": [
+                  1
+                ],
+                "border_rate": 6.0,
+                "needed_points": 4,
+                "label": "勝負駆け",
+                "condition": "4着以内"
+              }
+            }
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。18位を準優の線とみなす。線は他の選手の結果で動く"
         }
       },
       "attempts": [
@@ -1905,6 +2190,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:30:01+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "partial",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -1930,7 +2235,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.525
+      "missing_rate": 0.5
     },
     "2": {
       "fields": {
@@ -1993,7 +2298,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T14:23:55+09:00",
+          "collected_at": "2027-01-01T14:30:12+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -2056,7 +2361,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T14:23:55+09:00",
+          "collected_at": "2027-01-01T14:30:12+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -2089,7 +2394,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T14:23:55+09:00",
+          "collected_at": "2027-01-01T14:30:12+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -2165,7 +2470,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T14:23:55+09:00",
+          "collected_at": "2027-01-01T14:30:12+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -2192,7 +2497,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T14:23:55+09:00",
+          "collected_at": "2027-01-01T14:30:12+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -2291,7 +2596,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T14:23:55+09:00",
+          "collected_at": "2027-01-01T14:30:12+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -2384,7 +2689,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T14:23:55+09:00",
+          "collected_at": "2027-01-01T14:30:12+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -2795,7 +3100,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=02",
-          "collected_at": "2027-01-01T14:23:55+09:00",
+          "collected_at": "2027-01-01T14:30:12+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -2885,7 +3190,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T14:23:55+09:00",
+          "collected_at": "2027-01-01T14:30:12+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -2918,7 +3223,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T14:23:55+09:00",
+          "collected_at": "2027-01-01T14:30:12+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -3064,7 +3369,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T14:24:02+09:00",
+          "collected_at": "2027-01-01T14:30:19+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -3158,7 +3463,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:24:02+09:00",
+          "collected_at": "2027-01-01T14:30:19+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -3640,7 +3945,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:24:02+09:00",
+          "collected_at": "2027-01-01T14:30:19+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -3715,7 +4020,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T14:24:02+09:00",
+          "collected_at": "2027-01-01T14:30:19+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -3723,7 +4028,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:24:02+09:00",
+          "collected_at": "2027-01-01T14:30:19+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -3780,7 +4085,7 @@
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T14:24:02+09:00",
+          "collected_at": "2027-01-01T14:30:19+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -3832,6 +4137,292 @@
           "collected_at": "2027-01-01T14:24:02+09:00",
           "phase": "morning",
           "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
+        },
+        "qualification_scenarios": {
+          "status": "derived",
+          "value": {
+            "1": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 8.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.5
+              }
+            ],
+            "2": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 4.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 3.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 3.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 2.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 1.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 1.33
+              }
+            ],
+            "3": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 7.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 6.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 5.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 3.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 2.5
+              }
+            ],
+            "4": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 6.67
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 6.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 5.33
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.67
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.67
+              }
+            ],
+            "5": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 6.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 5.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 4.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 3.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 2.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 1.5
+              }
+            ],
+            "6": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 8.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.5
+              }
+            ]
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。このレースだけを足した得点率"
+        },
+        "qualification_battle": {
+          "status": "derived",
+          "value": {
+            "stage": "予選の途中(目安)",
+            "border": 18,
+            "boats": {
+              "1": {
+                "rate": 6.0,
+                "rank": 19.0,
+                "races_left_today": [
+                  2,
+                  12
+                ],
+                "border_rate": 6.0,
+                "needed_points": 12,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計12点"
+              },
+              "2": {
+                "rate": 1.5,
+                "rank": 40.0,
+                "races_left_today": [
+                  2,
+                  9
+                ],
+                "border_rate": 6.0,
+                "needed_points": 21,
+                "label": "届かない",
+                "condition": "今日すべて1着でも届かない"
+              },
+              "3": {
+                "rate": 4.0,
+                "rank": 32.0,
+                "races_left_today": [
+                  2,
+                  8
+                ],
+                "border_rate": 6.0,
+                "needed_points": 14,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計14点"
+              },
+              "4": {
+                "rate": 5.0,
+                "rank": 26.0,
+                "races_left_today": [
+                  2,
+                  7
+                ],
+                "border_rate": 6.0,
+                "needed_points": 14,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計14点"
+              },
+              "5": {
+                "rate": 2.0,
+                "rank": 39.0,
+                "races_left_today": [
+                  2,
+                  11
+                ],
+                "border_rate": 6.0,
+                "needed_points": 16,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計16点"
+              },
+              "6": {
+                "rate": 6.0,
+                "rank": 18.0,
+                "races_left_today": [
+                  2,
+                  10
+                ],
+                "border_rate": 6.0,
+                "needed_points": 12,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計12点"
+              }
+            }
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。18位を準優の線とみなす。線は他の選手の結果で動く"
         }
       },
       "attempts": [
@@ -3894,6 +4485,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:30:19+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -3918,7 +4529,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5
+      "missing_rate": 0.4762
     },
     "3": {
       "fields": {
@@ -3981,7 +4592,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T14:24:14+09:00",
+          "collected_at": "2027-01-01T14:30:30+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -4044,7 +4655,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T14:24:14+09:00",
+          "collected_at": "2027-01-01T14:30:30+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -4077,7 +4688,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T14:24:14+09:00",
+          "collected_at": "2027-01-01T14:30:30+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -4160,7 +4771,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T14:24:14+09:00",
+          "collected_at": "2027-01-01T14:30:30+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -4187,7 +4798,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T14:24:14+09:00",
+          "collected_at": "2027-01-01T14:30:30+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -4286,7 +4897,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T14:24:14+09:00",
+          "collected_at": "2027-01-01T14:30:30+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -4379,7 +4990,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T14:24:14+09:00",
+          "collected_at": "2027-01-01T14:30:30+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -4790,7 +5401,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=03",
-          "collected_at": "2027-01-01T14:24:14+09:00",
+          "collected_at": "2027-01-01T14:30:30+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -4880,7 +5491,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T14:24:14+09:00",
+          "collected_at": "2027-01-01T14:30:30+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -4913,7 +5524,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T14:24:14+09:00",
+          "collected_at": "2027-01-01T14:30:30+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -5059,7 +5670,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T14:24:22+09:00",
+          "collected_at": "2027-01-01T14:30:37+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -5153,7 +5764,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:24:22+09:00",
+          "collected_at": "2027-01-01T14:30:37+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -5627,7 +6238,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:24:22+09:00",
+          "collected_at": "2027-01-01T14:30:37+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -5702,7 +6313,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T14:24:22+09:00",
+          "collected_at": "2027-01-01T14:30:37+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -5710,7 +6321,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:24:22+09:00",
+          "collected_at": "2027-01-01T14:30:37+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -5767,7 +6378,7 @@
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T14:24:22+09:00",
+          "collected_at": "2027-01-01T14:30:37+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -5819,6 +6430,292 @@
           "collected_at": "2027-01-01T14:24:22+09:00",
           "phase": "morning",
           "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
+        },
+        "qualification_scenarios": {
+          "status": "derived",
+          "value": {
+            "1": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 5.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 4.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 4.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 3.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 2.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 2.33
+              }
+            ],
+            "2": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 8.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.5
+              }
+            ],
+            "3": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 7.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 6.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 4.33
+              }
+            ],
+            "4": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 8.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.5
+              }
+            ],
+            "5": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 10.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 9.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 8.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 7.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 6.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 5.5
+              }
+            ],
+            "6": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 10.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 9.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 8.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 8.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 7.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 7.0
+              }
+            ]
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。このレースだけを足した得点率"
+        },
+        "qualification_battle": {
+          "status": "derived",
+          "value": {
+            "stage": "予選の途中(目安)",
+            "border": 18,
+            "boats": {
+              "1": {
+                "rate": 3.0,
+                "rank": 34.0,
+                "races_left_today": [
+                  3,
+                  9
+                ],
+                "border_rate": 6.0,
+                "needed_points": 18,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計18点"
+              },
+              "2": {
+                "rate": 6.0,
+                "rank": 22.0,
+                "races_left_today": [
+                  3,
+                  10
+                ],
+                "border_rate": 6.0,
+                "needed_points": 12,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計12点"
+              },
+              "3": {
+                "rate": 6.0,
+                "rank": 16.0,
+                "races_left_today": [
+                  3,
+                  11
+                ],
+                "border_rate": 6.0,
+                "needed_points": 12,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計12点"
+              },
+              "4": {
+                "rate": 6.0,
+                "rank": 21.0,
+                "races_left_today": [
+                  3,
+                  7
+                ],
+                "border_rate": 6.0,
+                "needed_points": 12,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計12点"
+              },
+              "5": {
+                "rate": 10.0,
+                "rank": 3.0,
+                "races_left_today": [
+                  3,
+                  12
+                ],
+                "border_rate": 6.0,
+                "needed_points": 8,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計8点"
+              },
+              "6": {
+                "rate": 10.0,
+                "rank": 2.0,
+                "races_left_today": [
+                  3,
+                  8
+                ],
+                "border_rate": 6.0,
+                "needed_points": 4,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計4点"
+              }
+            }
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。18位を準優の線とみなす。線は他の選手の結果で動く"
         }
       },
       "attempts": [
@@ -5881,6 +6778,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:30:37+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -5905,7 +6822,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5
+      "missing_rate": 0.4762
     },
     "4": {
       "fields": {
@@ -5968,7 +6885,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T14:24:33+09:00",
+          "collected_at": "2027-01-01T14:30:48+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -6031,7 +6948,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T14:24:33+09:00",
+          "collected_at": "2027-01-01T14:30:48+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -6064,7 +6981,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T14:24:33+09:00",
+          "collected_at": "2027-01-01T14:30:48+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -6154,7 +7071,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T14:24:33+09:00",
+          "collected_at": "2027-01-01T14:30:48+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -6181,7 +7098,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T14:24:33+09:00",
+          "collected_at": "2027-01-01T14:30:48+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -6280,7 +7197,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T14:24:33+09:00",
+          "collected_at": "2027-01-01T14:30:48+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -6373,7 +7290,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T14:24:33+09:00",
+          "collected_at": "2027-01-01T14:30:48+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -6784,7 +7701,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=04",
-          "collected_at": "2027-01-01T14:24:33+09:00",
+          "collected_at": "2027-01-01T14:30:48+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -6874,7 +7791,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T14:24:33+09:00",
+          "collected_at": "2027-01-01T14:30:48+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -6907,7 +7824,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T14:24:33+09:00",
+          "collected_at": "2027-01-01T14:30:48+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -7053,7 +7970,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T14:24:41+09:00",
+          "collected_at": "2027-01-01T14:30:55+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -7147,7 +8064,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:24:41+09:00",
+          "collected_at": "2027-01-01T14:30:55+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -7638,7 +8555,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:24:42+09:00",
+          "collected_at": "2027-01-01T14:30:55+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -7713,7 +8630,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T14:24:42+09:00",
+          "collected_at": "2027-01-01T14:30:55+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -7721,7 +8638,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:24:42+09:00",
+          "collected_at": "2027-01-01T14:30:55+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -7778,7 +8695,7 @@
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T14:24:42+09:00",
+          "collected_at": "2027-01-01T14:30:55+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -7830,6 +8747,290 @@
           "collected_at": "2027-01-01T14:24:41+09:00",
           "phase": "morning",
           "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
+        },
+        "qualification_scenarios": {
+          "status": "derived",
+          "value": {
+            "1": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 9.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 8.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 7.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 7.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 6.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 6.0
+              }
+            ],
+            "2": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 9.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 8.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 8.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 7.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 6.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 6.33
+              }
+            ],
+            "3": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 10.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 9.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 8.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 7.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 6.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 5.5
+              }
+            ],
+            "4": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 8.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 6.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 5.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 5.0
+              }
+            ],
+            "5": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 9.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 8.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 7.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 6.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 5.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 4.5
+              }
+            ],
+            "6": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 5.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 4.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 3.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 3.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 2.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 2.0
+              }
+            ]
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。このレースだけを足した得点率"
+        },
+        "qualification_battle": {
+          "status": "derived",
+          "value": {
+            "stage": "予選の途中(目安)",
+            "border": 18,
+            "boats": {
+              "1": {
+                "rate": 8.5,
+                "rank": 8.0,
+                "races_left_today": [
+                  4,
+                  11
+                ],
+                "border_rate": 6.0,
+                "needed_points": 7,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計7点"
+              },
+              "2": {
+                "rate": 9.0,
+                "rank": 5.0,
+                "races_left_today": [
+                  4,
+                  10
+                ],
+                "border_rate": 6.0,
+                "needed_points": 6,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計6点"
+              },
+              "3": {
+                "rate": 10.0,
+                "rank": 4.0,
+                "races_left_today": [
+                  4,
+                  12
+                ],
+                "border_rate": 6.0,
+                "needed_points": 8,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計8点"
+              },
+              "4": {
+                "rate": 7.0,
+                "rank": 11.0,
+                "races_left_today": [
+                  4
+                ],
+                "border_rate": 6.0,
+                "needed_points": 4,
+                "label": "勝負駆け",
+                "condition": "4着以内"
+              },
+              "5": {
+                "rate": 8.0,
+                "rank": 9.0,
+                "races_left_today": [
+                  4,
+                  9
+                ],
+                "border_rate": 6.0,
+                "needed_points": 10,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計10点"
+              },
+              "6": {
+                "rate": 2.5,
+                "rank": 35.0,
+                "races_left_today": [
+                  4
+                ],
+                "border_rate": 6.0,
+                "needed_points": 13,
+                "label": "届かない",
+                "condition": "今日すべて1着でも届かない"
+              }
+            }
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。18位を準優の線とみなす。線は他の選手の結果で動く"
         }
       },
       "attempts": [
@@ -7892,6 +9093,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:30:55+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -7916,7 +9137,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5
+      "missing_rate": 0.4762
     },
     "5": {
       "fields": {
@@ -7979,7 +9200,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T14:24:53+09:00",
+          "collected_at": "2027-01-01T14:31:06+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -8042,7 +9263,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T14:24:53+09:00",
+          "collected_at": "2027-01-01T14:31:06+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -8075,7 +9296,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T14:24:53+09:00",
+          "collected_at": "2027-01-01T14:31:06+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -8165,7 +9386,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T14:24:53+09:00",
+          "collected_at": "2027-01-01T14:31:06+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -8192,7 +9413,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T14:24:53+09:00",
+          "collected_at": "2027-01-01T14:31:06+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -8291,7 +9512,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T14:24:53+09:00",
+          "collected_at": "2027-01-01T14:31:06+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -8384,7 +9605,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T14:24:53+09:00",
+          "collected_at": "2027-01-01T14:31:06+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -8795,7 +10016,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=05",
-          "collected_at": "2027-01-01T14:24:53+09:00",
+          "collected_at": "2027-01-01T14:31:06+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -8885,7 +10106,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T14:24:53+09:00",
+          "collected_at": "2027-01-01T14:31:06+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -8918,7 +10139,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T14:24:53+09:00",
+          "collected_at": "2027-01-01T14:31:06+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -9064,7 +10285,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T14:25:01+09:00",
+          "collected_at": "2027-01-01T14:31:13+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -9158,7 +10379,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:25:01+09:00",
+          "collected_at": "2027-01-01T14:31:13+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -9612,7 +10833,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:25:01+09:00",
+          "collected_at": "2027-01-01T14:31:13+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -9687,7 +10908,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T14:25:01+09:00",
+          "collected_at": "2027-01-01T14:31:13+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -9695,7 +10916,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:25:01+09:00",
+          "collected_at": "2027-01-01T14:31:13+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -9752,7 +10973,7 @@
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T14:25:01+09:00",
+          "collected_at": "2027-01-01T14:31:13+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -9804,6 +11025,290 @@
           "collected_at": "2027-01-01T14:25:01+09:00",
           "phase": "morning",
           "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
+        },
+        "qualification_scenarios": {
+          "status": "derived",
+          "value": {
+            "1": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 7.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 6.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 5.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 4.0
+              }
+            ],
+            "2": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 7.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 6.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 4.33
+              }
+            ],
+            "3": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 6.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 5.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 4.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 3.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 2.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 1.5
+              }
+            ],
+            "4": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 7.67
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.33
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.67
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 5.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 4.67
+              }
+            ],
+            "5": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 6.67
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 6.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 5.33
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.67
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.67
+              }
+            ],
+            "6": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 5.5
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 4.5
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 3.5
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 2.5
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 1.5
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 1.0
+              }
+            ]
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。このレースだけを足した得点率"
+        },
+        "qualification_battle": {
+          "status": "derived",
+          "value": {
+            "stage": "予選の途中(目安)",
+            "border": 18,
+            "boats": {
+              "1": {
+                "rate": 5.5,
+                "rank": 24.0,
+                "races_left_today": [
+                  5,
+                  10
+                ],
+                "border_rate": 6.0,
+                "needed_points": 13,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計13点"
+              },
+              "2": {
+                "rate": 6.0,
+                "rank": 17.0,
+                "races_left_today": [
+                  5
+                ],
+                "border_rate": 6.0,
+                "needed_points": 6,
+                "label": "勝負駆け",
+                "condition": "3着以内"
+              },
+              "3": {
+                "rate": 2.0,
+                "rank": 37.0,
+                "races_left_today": [
+                  5,
+                  11
+                ],
+                "border_rate": 6.0,
+                "needed_points": 16,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計16点"
+              },
+              "4": {
+                "rate": 6.5,
+                "rank": 15.0,
+                "races_left_today": [
+                  5,
+                  12
+                ],
+                "border_rate": 6.0,
+                "needed_points": 11,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計11点"
+              },
+              "5": {
+                "rate": 5.0,
+                "rank": 25.0,
+                "races_left_today": [
+                  5
+                ],
+                "border_rate": 6.0,
+                "needed_points": 8,
+                "label": "勝負駆け",
+                "condition": "2着以内"
+              },
+              "6": {
+                "rate": 1.0,
+                "rank": 44.0,
+                "races_left_today": [
+                  5,
+                  9
+                ],
+                "border_rate": 6.0,
+                "needed_points": 17,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計17点"
+              }
+            }
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。18位を準優の線とみなす。線は他の選手の結果で動く"
         }
       },
       "attempts": [
@@ -9866,6 +11371,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:31:13+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -9890,7 +11415,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5
+      "missing_rate": 0.4762
     },
     "6": {
       "fields": {
@@ -9953,7 +11478,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T14:25:12+09:00",
+          "collected_at": "2027-01-01T14:31:24+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -10016,7 +11541,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T14:25:12+09:00",
+          "collected_at": "2027-01-01T14:31:24+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -10049,7 +11574,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T14:25:12+09:00",
+          "collected_at": "2027-01-01T14:31:24+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -10146,7 +11671,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T14:25:12+09:00",
+          "collected_at": "2027-01-01T14:31:24+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -10173,7 +11698,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T14:25:12+09:00",
+          "collected_at": "2027-01-01T14:31:24+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -10272,7 +11797,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T14:25:12+09:00",
+          "collected_at": "2027-01-01T14:31:24+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -10365,7 +11890,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T14:25:12+09:00",
+          "collected_at": "2027-01-01T14:31:24+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -10776,7 +12301,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=06",
-          "collected_at": "2027-01-01T14:25:12+09:00",
+          "collected_at": "2027-01-01T14:31:24+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -10866,7 +12391,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T14:25:12+09:00",
+          "collected_at": "2027-01-01T14:31:24+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -10899,7 +12424,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T14:25:12+09:00",
+          "collected_at": "2027-01-01T14:31:24+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -11045,7 +12570,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T14:25:19+09:00",
+          "collected_at": "2027-01-01T14:31:30+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -11139,7 +12664,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:25:19+09:00",
+          "collected_at": "2027-01-01T14:31:30+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -11570,7 +13095,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:25:19+09:00",
+          "collected_at": "2027-01-01T14:31:30+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -11645,7 +13170,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T14:25:19+09:00",
+          "collected_at": "2027-01-01T14:31:30+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -11653,7 +13178,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:25:19+09:00",
+          "collected_at": "2027-01-01T14:31:30+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -11709,7 +13234,7 @@
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T14:25:19+09:00",
+          "collected_at": "2027-01-01T14:31:30+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -11761,6 +13286,289 @@
           "collected_at": "2027-01-01T14:25:19+09:00",
           "phase": "morning",
           "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
+        },
+        "qualification_scenarios": {
+          "status": "derived",
+          "value": {
+            "1": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 6.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 5.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 4.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 3.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.0
+              }
+            ],
+            "2": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 8.5
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.5
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.5
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.5
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.5
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 4.0
+              }
+            ],
+            "3": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 7.67
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.33
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.67
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 5.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 4.67
+              }
+            ],
+            "4": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 10.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 9.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 8.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 8.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 7.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 7.0
+              }
+            ],
+            "5": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 9.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 8.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 8.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 7.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 6.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 6.33
+              }
+            ],
+            "6": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 4.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 3.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 3.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 2.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 1.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 1.33
+              }
+            ]
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。このレースだけを足した得点率"
+        },
+        "qualification_battle": {
+          "status": "derived",
+          "value": {
+            "stage": "予選の途中(目安)",
+            "border": 18,
+            "boats": {
+              "1": {
+                "rate": 4.0,
+                "rank": 29.0,
+                "races_left_today": [
+                  6
+                ],
+                "border_rate": 6.0,
+                "needed_points": 10,
+                "label": "勝負駆け",
+                "condition": "1着以内"
+              },
+              "2": {
+                "rate": 7.0,
+                "rank": 13.0,
+                "races_left_today": [
+                  6,
+                  12
+                ],
+                "border_rate": 6.0,
+                "needed_points": 11,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計11点"
+              },
+              "3": {
+                "rate": 6.5,
+                "rank": 14.0,
+                "races_left_today": [
+                  6
+                ],
+                "border_rate": 6.0,
+                "needed_points": 5,
+                "label": "勝負駆け",
+                "condition": "3着以内"
+              },
+              "4": {
+                "rate": 10.0,
+                "rank": 1.0,
+                "races_left_today": [
+                  6
+                ],
+                "border_rate": 6.0,
+                "needed_points": 0,
+                "label": "安全圏",
+                "condition": "完走すれば届く"
+              },
+              "5": {
+                "rate": 9.0,
+                "rank": 7.0,
+                "races_left_today": [
+                  6,
+                  11
+                ],
+                "border_rate": 6.0,
+                "needed_points": 6,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計6点"
+              },
+              "6": {
+                "rate": 1.5,
+                "rank": 41.0,
+                "races_left_today": [
+                  1,
+                  6
+                ],
+                "border_rate": 6.0,
+                "needed_points": 21,
+                "label": "届かない",
+                "condition": "今日すべて1着でも届かない"
+              }
+            }
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。18位を準優の線とみなす。線は他の選手の結果で動く"
         }
       },
       "attempts": [
@@ -11823,6 +13631,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:31:30+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -11847,7 +13675,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5
+      "missing_rate": 0.4762
     },
     "7": {
       "fields": {
@@ -11910,7 +13738,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T14:25:29+09:00",
+          "collected_at": "2027-01-01T14:31:41+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -11973,7 +13801,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T14:25:29+09:00",
+          "collected_at": "2027-01-01T14:31:41+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -12006,7 +13834,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T14:25:29+09:00",
+          "collected_at": "2027-01-01T14:31:41+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -12096,7 +13924,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T14:25:29+09:00",
+          "collected_at": "2027-01-01T14:31:41+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -12123,7 +13951,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T14:25:29+09:00",
+          "collected_at": "2027-01-01T14:31:41+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -12222,7 +14050,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T14:25:29+09:00",
+          "collected_at": "2027-01-01T14:31:41+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -12315,7 +14143,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T14:25:29+09:00",
+          "collected_at": "2027-01-01T14:31:41+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -12726,7 +14554,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=07",
-          "collected_at": "2027-01-01T14:25:29+09:00",
+          "collected_at": "2027-01-01T14:31:41+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -12816,7 +14644,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T14:25:29+09:00",
+          "collected_at": "2027-01-01T14:31:41+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -12849,7 +14677,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T14:25:29+09:00",
+          "collected_at": "2027-01-01T14:31:41+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -12995,7 +14823,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T14:25:33+09:00",
+          "collected_at": "2027-01-01T14:31:45+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -13089,7 +14917,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:25:33+09:00",
+          "collected_at": "2027-01-01T14:31:45+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -13511,7 +15339,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:25:33+09:00",
+          "collected_at": "2027-01-01T14:31:45+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -13586,7 +15414,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T14:25:33+09:00",
+          "collected_at": "2027-01-01T14:31:45+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -13594,7 +15422,7 @@
           "status": "verified",
           "value": true,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:25:33+09:00",
+          "collected_at": "2027-01-01T14:31:45+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -13650,7 +15478,7 @@
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T14:25:33+09:00",
+          "collected_at": "2027-01-01T14:31:45+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -13702,6 +15530,290 @@
           "collected_at": "2027-01-01T14:25:33+09:00",
           "phase": "morning",
           "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
+        },
+        "qualification_scenarios": {
+          "status": "derived",
+          "value": {
+            "1": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 6.67
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 6.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 5.33
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.67
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.67
+              }
+            ],
+            "2": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 5.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 4.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 3.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 3.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 2.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 2.0
+              }
+            ],
+            "3": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 9.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 8.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 8.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 7.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 6.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 6.33
+              }
+            ],
+            "4": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 5.5
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 4.5
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 3.5
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 2.5
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 1.5
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 1.0
+              }
+            ],
+            "5": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 8.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.5
+              }
+            ],
+            "6": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 4.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 3.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 2.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 2.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 1.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 1.0
+              }
+            ]
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。このレースだけを足した得点率"
+        },
+        "qualification_battle": {
+          "status": "derived",
+          "value": {
+            "stage": "予選の途中(目安)",
+            "border": 18,
+            "boats": {
+              "1": {
+                "rate": 5.0,
+                "rank": 26.0,
+                "races_left_today": [
+                  2,
+                  7
+                ],
+                "border_rate": 6.0,
+                "needed_points": 14,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計14点"
+              },
+              "2": {
+                "rate": 2.5,
+                "rank": 36.0,
+                "races_left_today": [
+                  7
+                ],
+                "border_rate": 6.0,
+                "needed_points": 13,
+                "label": "届かない",
+                "condition": "今日すべて1着でも届かない"
+              },
+              "3": {
+                "rate": 9.0,
+                "rank": 6.0,
+                "races_left_today": [
+                  7,
+                  12
+                ],
+                "border_rate": 6.0,
+                "needed_points": 6,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計6点"
+              },
+              "4": {
+                "rate": 1.0,
+                "rank": 43.0,
+                "races_left_today": [
+                  1,
+                  7
+                ],
+                "border_rate": 6.0,
+                "needed_points": 17,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計17点"
+              },
+              "5": {
+                "rate": 6.0,
+                "rank": 21.0,
+                "races_left_today": [
+                  3,
+                  7
+                ],
+                "border_rate": 6.0,
+                "needed_points": 12,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計12点"
+              },
+              "6": {
+                "rate": 1.0,
+                "rank": 42.0,
+                "races_left_today": [
+                  7
+                ],
+                "border_rate": 6.0,
+                "needed_points": 16,
+                "label": "届かない",
+                "condition": "今日すべて1着でも届かない"
+              }
+            }
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。18位を準優の線とみなす。線は他の選手の結果で動く"
         }
       },
       "attempts": [
@@ -13764,6 +15876,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:31:45+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -13788,7 +15920,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5
+      "missing_rate": 0.4762
     },
     "8": {
       "fields": {
@@ -13851,7 +15983,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T14:25:44+09:00",
+          "collected_at": "2027-01-01T14:31:55+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -13914,7 +16046,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T14:25:44+09:00",
+          "collected_at": "2027-01-01T14:31:55+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -13947,7 +16079,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T14:25:44+09:00",
+          "collected_at": "2027-01-01T14:31:55+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -14037,7 +16169,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T14:25:44+09:00",
+          "collected_at": "2027-01-01T14:31:55+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -14064,7 +16196,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T14:25:44+09:00",
+          "collected_at": "2027-01-01T14:31:55+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -14163,7 +16295,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T14:25:44+09:00",
+          "collected_at": "2027-01-01T14:31:55+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -14256,7 +16388,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T14:25:44+09:00",
+          "collected_at": "2027-01-01T14:31:55+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -14667,7 +16799,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=08",
-          "collected_at": "2027-01-01T14:25:44+09:00",
+          "collected_at": "2027-01-01T14:31:55+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -14757,7 +16889,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T14:25:44+09:00",
+          "collected_at": "2027-01-01T14:31:55+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -14790,7 +16922,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T14:25:44+09:00",
+          "collected_at": "2027-01-01T14:31:55+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -14936,7 +17068,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T14:25:48+09:00",
+          "collected_at": "2027-01-01T14:31:58+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -15030,7 +17162,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:25:48+09:00",
+          "collected_at": "2027-01-01T14:31:58+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -15526,7 +17658,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:25:49+09:00",
+          "collected_at": "2027-01-01T14:31:58+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -15601,7 +17733,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T14:25:49+09:00",
+          "collected_at": "2027-01-01T14:31:58+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -15609,7 +17741,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:25:49+09:00",
+          "collected_at": "2027-01-01T14:31:58+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -15666,7 +17798,7 @@
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T14:25:49+09:00",
+          "collected_at": "2027-01-01T14:31:58+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -15718,6 +17850,289 @@
           "collected_at": "2027-01-01T14:25:48+09:00",
           "phase": "morning",
           "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
+        },
+        "qualification_scenarios": {
+          "status": "derived",
+          "value": {
+            "1": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 8.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.5
+              }
+            ],
+            "2": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 6.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 5.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 4.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 3.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.0
+              }
+            ],
+            "3": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 6.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 5.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 4.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 3.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.0
+              }
+            ],
+            "4": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 10.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 9.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 8.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 8.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 7.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 7.0
+              }
+            ],
+            "5": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 7.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 6.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 5.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 3.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 2.5
+              }
+            ],
+            "6": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 6.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 5.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 5.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 3.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.33
+              }
+            ]
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。このレースだけを足した得点率"
+        },
+        "qualification_battle": {
+          "status": "derived",
+          "value": {
+            "stage": "予選の途中(目安)",
+            "border": 18,
+            "boats": {
+              "1": {
+                "rate": 6.0,
+                "rank": 20.0,
+                "races_left_today": [
+                  1,
+                  8
+                ],
+                "border_rate": 6.0,
+                "needed_points": 12,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計12点"
+              },
+              "2": {
+                "rate": 4.0,
+                "rank": 30.0,
+                "races_left_today": [
+                  8
+                ],
+                "border_rate": 6.0,
+                "needed_points": 10,
+                "label": "勝負駆け",
+                "condition": "1着以内"
+              },
+              "3": {
+                "rate": 4.0,
+                "rank": 28.0,
+                "races_left_today": [
+                  8
+                ],
+                "border_rate": 6.0,
+                "needed_points": 10,
+                "label": "勝負駆け",
+                "condition": "1着以内"
+              },
+              "4": {
+                "rate": 10.0,
+                "rank": 2.0,
+                "races_left_today": [
+                  3,
+                  8
+                ],
+                "border_rate": 6.0,
+                "needed_points": 4,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計4点"
+              },
+              "5": {
+                "rate": 4.0,
+                "rank": 32.0,
+                "races_left_today": [
+                  2,
+                  8
+                ],
+                "border_rate": 6.0,
+                "needed_points": 14,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計14点"
+              },
+              "6": {
+                "rate": 4.5,
+                "rank": 27.0,
+                "races_left_today": [
+                  8
+                ],
+                "border_rate": 6.0,
+                "needed_points": 9,
+                "label": "勝負駆け",
+                "condition": "1着以内"
+              }
+            }
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。18位を準優の線とみなす。線は他の選手の結果で動く"
         }
       },
       "attempts": [
@@ -15780,6 +18195,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:31:58+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -15804,7 +18239,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5
+      "missing_rate": 0.4762
     },
     "9": {
       "fields": {
@@ -15867,7 +18302,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T14:25:59+09:00",
+          "collected_at": "2027-01-01T14:32:08+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -15930,7 +18365,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T14:25:59+09:00",
+          "collected_at": "2027-01-01T14:32:08+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -15963,7 +18398,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T14:25:59+09:00",
+          "collected_at": "2027-01-01T14:32:08+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -16053,7 +18488,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T14:25:59+09:00",
+          "collected_at": "2027-01-01T14:32:08+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -16080,7 +18515,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T14:25:59+09:00",
+          "collected_at": "2027-01-01T14:32:08+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -16179,7 +18614,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T14:25:59+09:00",
+          "collected_at": "2027-01-01T14:32:08+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -16272,7 +18707,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T14:25:59+09:00",
+          "collected_at": "2027-01-01T14:32:08+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -16683,7 +19118,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=09",
-          "collected_at": "2027-01-01T14:25:59+09:00",
+          "collected_at": "2027-01-01T14:32:08+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -16773,7 +19208,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T14:25:59+09:00",
+          "collected_at": "2027-01-01T14:32:08+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -16806,7 +19241,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T14:25:59+09:00",
+          "collected_at": "2027-01-01T14:32:08+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -16952,7 +19387,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T14:26:02+09:00",
+          "collected_at": "2027-01-01T14:32:11+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -17046,7 +19481,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:26:02+09:00",
+          "collected_at": "2027-01-01T14:32:11+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -17471,7 +19906,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:26:02+09:00",
+          "collected_at": "2027-01-01T14:32:11+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -17546,7 +19981,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T14:26:02+09:00",
+          "collected_at": "2027-01-01T14:32:11+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -17554,7 +19989,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:26:02+09:00",
+          "collected_at": "2027-01-01T14:32:11+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -17611,7 +20046,7 @@
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T14:26:02+09:00",
+          "collected_at": "2027-01-01T14:32:11+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -17663,6 +20098,290 @@
           "collected_at": "2027-01-01T14:26:02+09:00",
           "phase": "morning",
           "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
+        },
+        "qualification_scenarios": {
+          "status": "derived",
+          "value": {
+            "1": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 4.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 3.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 3.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 2.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 1.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 1.33
+              }
+            ],
+            "2": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 5.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 4.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 4.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 3.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 2.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 2.33
+              }
+            ],
+            "3": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 7.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 6.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 5.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 4.0
+              }
+            ],
+            "4": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 5.5
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 4.5
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 3.5
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 2.5
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 1.5
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 1.0
+              }
+            ],
+            "5": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 5.67
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 5.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 4.33
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 3.67
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 3.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 2.67
+              }
+            ],
+            "6": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 9.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 8.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 7.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 6.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 5.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 4.5
+              }
+            ]
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。このレースだけを足した得点率"
+        },
+        "qualification_battle": {
+          "status": "derived",
+          "value": {
+            "stage": "予選の途中(目安)",
+            "border": 18,
+            "boats": {
+              "1": {
+                "rate": 1.5,
+                "rank": 40.0,
+                "races_left_today": [
+                  2,
+                  9
+                ],
+                "border_rate": 6.0,
+                "needed_points": 21,
+                "label": "届かない",
+                "condition": "今日すべて1着でも届かない"
+              },
+              "2": {
+                "rate": 3.0,
+                "rank": 34.0,
+                "races_left_today": [
+                  3,
+                  9
+                ],
+                "border_rate": 6.0,
+                "needed_points": 18,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計18点"
+              },
+              "3": {
+                "rate": 5.5,
+                "rank": 23.0,
+                "races_left_today": [
+                  9
+                ],
+                "border_rate": 6.0,
+                "needed_points": 7,
+                "label": "勝負駆け",
+                "condition": "2着以内"
+              },
+              "4": {
+                "rate": 1.0,
+                "rank": 44.0,
+                "races_left_today": [
+                  5,
+                  9
+                ],
+                "border_rate": 6.0,
+                "needed_points": 17,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計17点"
+              },
+              "5": {
+                "rate": 3.5,
+                "rank": 33.0,
+                "races_left_today": [
+                  9
+                ],
+                "border_rate": 6.0,
+                "needed_points": 11,
+                "label": "届かない",
+                "condition": "今日すべて1着でも届かない"
+              },
+              "6": {
+                "rate": 8.0,
+                "rank": 9.0,
+                "races_left_today": [
+                  4,
+                  9
+                ],
+                "border_rate": 6.0,
+                "needed_points": 10,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計10点"
+              }
+            }
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。18位を準優の線とみなす。線は他の選手の結果で動く"
         }
       },
       "attempts": [
@@ -17725,6 +20444,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:32:11+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -17749,7 +20488,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5
+      "missing_rate": 0.4762
     },
     "10": {
       "fields": {
@@ -17812,7 +20551,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T14:26:14+09:00",
+          "collected_at": "2027-01-01T14:32:22+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -17875,7 +20614,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T14:26:14+09:00",
+          "collected_at": "2027-01-01T14:32:22+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -17908,7 +20647,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T14:26:14+09:00",
+          "collected_at": "2027-01-01T14:32:22+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -17991,7 +20730,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T14:26:14+09:00",
+          "collected_at": "2027-01-01T14:32:22+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -18018,7 +20757,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T14:26:14+09:00",
+          "collected_at": "2027-01-01T14:32:22+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -18117,7 +20856,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T14:26:14+09:00",
+          "collected_at": "2027-01-01T14:32:22+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -18210,7 +20949,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T14:26:14+09:00",
+          "collected_at": "2027-01-01T14:32:22+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -18621,7 +21360,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=10",
-          "collected_at": "2027-01-01T14:26:14+09:00",
+          "collected_at": "2027-01-01T14:32:22+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -18711,7 +21450,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T14:26:14+09:00",
+          "collected_at": "2027-01-01T14:32:22+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -18744,7 +21483,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T14:26:14+09:00",
+          "collected_at": "2027-01-01T14:32:22+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -18890,7 +21629,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T14:26:15+09:00",
+          "collected_at": "2027-01-01T14:32:23+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -18984,7 +21723,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:26:15+09:00",
+          "collected_at": "2027-01-01T14:32:23+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -19474,7 +22213,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:26:15+09:00",
+          "collected_at": "2027-01-01T14:32:23+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -19549,7 +22288,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T14:26:15+09:00",
+          "collected_at": "2027-01-01T14:32:23+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -19557,7 +22296,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:26:15+09:00",
+          "collected_at": "2027-01-01T14:32:23+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -19614,7 +22353,7 @@
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T14:26:15+09:00",
+          "collected_at": "2027-01-01T14:32:23+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -19666,6 +22405,291 @@
           "collected_at": "2027-01-01T14:26:15+09:00",
           "phase": "morning",
           "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
+        },
+        "qualification_scenarios": {
+          "status": "derived",
+          "value": {
+            "1": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 8.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 7.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 6.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 5.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 5.33
+              }
+            ],
+            "2": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 7.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 6.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 5.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 3.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 2.5
+              }
+            ],
+            "3": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 9.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 8.67
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 8.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 7.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 6.67
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 6.33
+              }
+            ],
+            "4": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 8.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.5
+              }
+            ],
+            "5": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 7.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 6.33
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 5.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.33
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 4.0
+              }
+            ],
+            "6": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 8.0
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 7.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 6.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 5.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.5
+              }
+            ]
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。このレースだけを足した得点率"
+        },
+        "qualification_battle": {
+          "status": "derived",
+          "value": {
+            "stage": "予選の途中(目安)",
+            "border": 18,
+            "boats": {
+              "1": {
+                "rate": 7.5,
+                "rank": 10.0,
+                "races_left_today": [
+                  10
+                ],
+                "border_rate": 6.0,
+                "needed_points": 3,
+                "label": "勝負駆け",
+                "condition": "4着以内"
+              },
+              "2": {
+                "rate": 4.0,
+                "rank": 31.0,
+                "races_left_today": [
+                  1,
+                  10
+                ],
+                "border_rate": 6.0,
+                "needed_points": 14,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計14点"
+              },
+              "3": {
+                "rate": 9.0,
+                "rank": 5.0,
+                "races_left_today": [
+                  4,
+                  10
+                ],
+                "border_rate": 6.0,
+                "needed_points": 6,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計6点"
+              },
+              "4": {
+                "rate": 6.0,
+                "rank": 18.0,
+                "races_left_today": [
+                  2,
+                  10
+                ],
+                "border_rate": 6.0,
+                "needed_points": 12,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計12点"
+              },
+              "5": {
+                "rate": 5.5,
+                "rank": 24.0,
+                "races_left_today": [
+                  5,
+                  10
+                ],
+                "border_rate": 6.0,
+                "needed_points": 13,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計13点"
+              },
+              "6": {
+                "rate": 6.0,
+                "rank": 22.0,
+                "races_left_today": [
+                  3,
+                  10
+                ],
+                "border_rate": 6.0,
+                "needed_points": 12,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計12点"
+              }
+            }
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選。18位を準優の線とみなす。線は他の選手の結果で動く"
         }
       },
       "attempts": [
@@ -19728,6 +22752,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:32:23+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -19752,7 +22796,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5
+      "missing_rate": 0.4762
     },
     "11": {
       "fields": {
@@ -19815,7 +22859,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T14:26:17+09:00",
+          "collected_at": "2027-01-01T14:32:25+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -19878,7 +22922,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T14:26:17+09:00",
+          "collected_at": "2027-01-01T14:32:25+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -19911,7 +22955,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T14:26:17+09:00",
+          "collected_at": "2027-01-01T14:32:25+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -19994,7 +23038,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T14:26:17+09:00",
+          "collected_at": "2027-01-01T14:32:25+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -20021,7 +23065,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T14:26:17+09:00",
+          "collected_at": "2027-01-01T14:32:25+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -20120,7 +23164,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T14:26:18+09:00",
+          "collected_at": "2027-01-01T14:32:26+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -20213,7 +23257,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T14:26:18+09:00",
+          "collected_at": "2027-01-01T14:32:26+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -20624,7 +23668,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=11",
-          "collected_at": "2027-01-01T14:26:18+09:00",
+          "collected_at": "2027-01-01T14:32:26+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -20714,7 +23758,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T14:26:18+09:00",
+          "collected_at": "2027-01-01T14:32:26+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -20747,7 +23791,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T14:26:18+09:00",
+          "collected_at": "2027-01-01T14:32:26+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -20893,7 +23937,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T14:26:18+09:00",
+          "collected_at": "2027-01-01T14:32:26+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -20987,7 +24031,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:26:18+09:00",
+          "collected_at": "2027-01-01T14:32:26+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -21492,7 +24536,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:26:18+09:00",
+          "collected_at": "2027-01-01T14:32:26+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -21567,7 +24611,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T14:26:18+09:00",
+          "collected_at": "2027-01-01T14:32:26+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -21575,7 +24619,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:26:18+09:00",
+          "collected_at": "2027-01-01T14:32:26+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -21632,7 +24676,7 @@
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T14:26:18+09:00",
+          "collected_at": "2027-01-01T14:32:26+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -21684,6 +24728,292 @@
           "collected_at": "2027-01-01T14:26:18+09:00",
           "phase": "morning",
           "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
+        },
+        "qualification_scenarios": {
+          "status": "derived",
+          "value": {
+            "1": [
+              {
+                "finish": 1,
+                "points": 11,
+                "rate": 9.67
+              },
+              {
+                "finish": 2,
+                "points": 9,
+                "rate": 9.0
+              },
+              {
+                "finish": 3,
+                "points": 7,
+                "rate": 8.33
+              },
+              {
+                "finish": 4,
+                "points": 6,
+                "rate": 8.0
+              },
+              {
+                "finish": 5,
+                "points": 4,
+                "rate": 7.33
+              },
+              {
+                "finish": 6,
+                "points": 3,
+                "rate": 7.0
+              }
+            ],
+            "2": [
+              {
+                "finish": 1,
+                "points": 11,
+                "rate": 6.5
+              },
+              {
+                "finish": 2,
+                "points": 9,
+                "rate": 5.5
+              },
+              {
+                "finish": 3,
+                "points": 7,
+                "rate": 4.5
+              },
+              {
+                "finish": 4,
+                "points": 6,
+                "rate": 4.0
+              },
+              {
+                "finish": 5,
+                "points": 4,
+                "rate": 3.0
+              },
+              {
+                "finish": 6,
+                "points": 3,
+                "rate": 2.5
+              }
+            ],
+            "3": [
+              {
+                "finish": 1,
+                "points": 11,
+                "rate": 9.33
+              },
+              {
+                "finish": 2,
+                "points": 9,
+                "rate": 8.67
+              },
+              {
+                "finish": 3,
+                "points": 7,
+                "rate": 8.0
+              },
+              {
+                "finish": 4,
+                "points": 6,
+                "rate": 7.67
+              },
+              {
+                "finish": 5,
+                "points": 4,
+                "rate": 7.0
+              },
+              {
+                "finish": 6,
+                "points": 3,
+                "rate": 6.67
+              }
+            ],
+            "4": [
+              {
+                "finish": 1,
+                "points": 11,
+                "rate": 7.67
+              },
+              {
+                "finish": 2,
+                "points": 9,
+                "rate": 7.0
+              },
+              {
+                "finish": 3,
+                "points": 7,
+                "rate": 6.33
+              },
+              {
+                "finish": 4,
+                "points": 6,
+                "rate": 6.0
+              },
+              {
+                "finish": 5,
+                "points": 4,
+                "rate": 5.33
+              },
+              {
+                "finish": 6,
+                "points": 3,
+                "rate": 5.0
+              }
+            ],
+            "5": [
+              {
+                "finish": 1,
+                "points": 11,
+                "rate": 6.5
+              },
+              {
+                "finish": 2,
+                "points": 9,
+                "rate": 5.5
+              },
+              {
+                "finish": 3,
+                "points": 7,
+                "rate": 4.5
+              },
+              {
+                "finish": 4,
+                "points": 6,
+                "rate": 4.0
+              },
+              {
+                "finish": 5,
+                "points": 4,
+                "rate": 3.0
+              },
+              {
+                "finish": 6,
+                "points": 3,
+                "rate": 2.5
+              }
+            ],
+            "6": [
+              {
+                "finish": 1,
+                "points": 11,
+                "rate": 6.5
+              },
+              {
+                "finish": 2,
+                "points": 9,
+                "rate": 5.5
+              },
+              {
+                "finish": 3,
+                "points": 7,
+                "rate": 4.5
+              },
+              {
+                "finish": 4,
+                "points": 6,
+                "rate": 4.0
+              },
+              {
+                "finish": 5,
+                "points": 4,
+                "rate": 3.0
+              },
+              {
+                "finish": 6,
+                "points": 3,
+                "rate": 2.5
+              }
+            ]
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選特選。このレースだけを足した得点率"
+        },
+        "qualification_battle": {
+          "status": "derived",
+          "value": {
+            "stage": "予選の途中(目安)",
+            "border": 18,
+            "boats": {
+              "1": {
+                "rate": 9.0,
+                "rank": 7.0,
+                "races_left_today": [
+                  6,
+                  11
+                ],
+                "border_rate": 6.0,
+                "needed_points": 6,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計6点"
+              },
+              "2": {
+                "rate": 2.0,
+                "rank": 37.0,
+                "races_left_today": [
+                  5,
+                  11
+                ],
+                "border_rate": 6.0,
+                "needed_points": 16,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計16点"
+              },
+              "3": {
+                "rate": 8.5,
+                "rank": 8.0,
+                "races_left_today": [
+                  4,
+                  11
+                ],
+                "border_rate": 6.0,
+                "needed_points": 7,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計7点"
+              },
+              "4": {
+                "rate": 6.0,
+                "rank": 16.0,
+                "races_left_today": [
+                  3,
+                  11
+                ],
+                "border_rate": 6.0,
+                "needed_points": 12,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計12点"
+              },
+              "5": {
+                "rate": 2.0,
+                "rank": 38.0,
+                "races_left_today": [
+                  1,
+                  11
+                ],
+                "border_rate": 6.0,
+                "needed_points": 16,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計16点"
+              },
+              "6": {
+                "rate": 2.0,
+                "rank": 39.0,
+                "races_left_today": [
+                  2,
+                  11
+                ],
+                "border_rate": 6.0,
+                "needed_points": 16,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計16点"
+              }
+            }
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選特選。18位を準優の線とみなす。線は他の選手の結果で動く"
         }
       },
       "attempts": [
@@ -21746,6 +25076,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:32:26+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -21770,7 +25120,7 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5
+      "missing_rate": 0.4762
     },
     "12": {
       "fields": {
@@ -21833,7 +25183,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "公式番組表と登録番号を照合済み"
         },
@@ -21896,7 +25246,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "平均STだけは Open API(非公式)の値。ほかは大村公式"
         },
@@ -21929,7 +25279,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning"
         },
         "meeting_results": {
@@ -22005,7 +25355,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "対象レースより前の結果だけを保存"
         },
@@ -22032,7 +25382,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "今節平均ST。まだ走っていない艇は空欄"
         },
@@ -22131,7 +25481,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "前日予想。買い目は画像のため保存できない"
         },
@@ -22224,7 +25574,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "全国成績。艇番と同じコースだけが載る。その他は4着以下など。null はそのコースの成績が公式にない選手"
         },
@@ -22635,7 +25985,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/syussou.php?day=20270101&race=12",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "枠番別。進入の空欄は枠なり"
         },
@@ -22725,7 +26075,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/motor.php?day=20270101",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "エンジン通信簿。rating が今回、previous_rating が前日の評価"
         },
@@ -22758,7 +26108,7 @@
             }
           },
           "source": "https://omurakyotei.jp/yosou/ranking_time.php?day=20270101",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning"
         },
         "motor_history": {
@@ -22904,7 +26254,7 @@
             ]
           },
           "source": "https://omurakyotei.jp/data/motor_d.php",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "このモーターの直近3節。新しい節から順"
         },
@@ -22998,7 +26348,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
@@ -23484,7 +26834,7 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
@@ -23559,7 +26909,7 @@
             }
           },
           "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "公式番組表+Open API(非公式)"
         },
@@ -23567,7 +26917,7 @@
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "公式番組表の見出し"
         },
@@ -23624,7 +26974,7 @@
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T14:26:20+09:00",
+          "collected_at": "2027-01-01T14:32:27+09:00",
           "phase": "morning",
           "detail": "6艇内の順位。同じ値は同順位"
         },
@@ -23676,6 +27026,292 @@
           "collected_at": "2027-01-01T14:26:20+09:00",
           "phase": "morning",
           "detail": "全国公式のレーサー期別成績。算出期間 20260501〜20261031。半年ごとの値で、最近の調子は反映しない"
+        },
+        "qualification_scenarios": {
+          "status": "derived",
+          "value": {
+            "1": [
+              {
+                "finish": 1,
+                "points": 11,
+                "rate": 9.67
+              },
+              {
+                "finish": 2,
+                "points": 9,
+                "rate": 9.0
+              },
+              {
+                "finish": 3,
+                "points": 7,
+                "rate": 8.33
+              },
+              {
+                "finish": 4,
+                "points": 6,
+                "rate": 8.0
+              },
+              {
+                "finish": 5,
+                "points": 4,
+                "rate": 7.33
+              },
+              {
+                "finish": 6,
+                "points": 3,
+                "rate": 7.0
+              }
+            ],
+            "2": [
+              {
+                "finish": 1,
+                "points": 11,
+                "rate": 10.5
+              },
+              {
+                "finish": 2,
+                "points": 9,
+                "rate": 9.5
+              },
+              {
+                "finish": 3,
+                "points": 7,
+                "rate": 8.5
+              },
+              {
+                "finish": 4,
+                "points": 6,
+                "rate": 8.0
+              },
+              {
+                "finish": 5,
+                "points": 4,
+                "rate": 7.0
+              },
+              {
+                "finish": 6,
+                "points": 3,
+                "rate": 6.5
+              }
+            ],
+            "3": [
+              {
+                "finish": 1,
+                "points": 11,
+                "rate": 8.0
+              },
+              {
+                "finish": 2,
+                "points": 9,
+                "rate": 7.33
+              },
+              {
+                "finish": 3,
+                "points": 7,
+                "rate": 6.67
+              },
+              {
+                "finish": 4,
+                "points": 6,
+                "rate": 6.33
+              },
+              {
+                "finish": 5,
+                "points": 4,
+                "rate": 5.67
+              },
+              {
+                "finish": 6,
+                "points": 3,
+                "rate": 5.33
+              }
+            ],
+            "4": [
+              {
+                "finish": 1,
+                "points": 11,
+                "rate": 8.5
+              },
+              {
+                "finish": 2,
+                "points": 9,
+                "rate": 7.5
+              },
+              {
+                "finish": 3,
+                "points": 7,
+                "rate": 6.5
+              },
+              {
+                "finish": 4,
+                "points": 6,
+                "rate": 6.0
+              },
+              {
+                "finish": 5,
+                "points": 4,
+                "rate": 5.0
+              },
+              {
+                "finish": 6,
+                "points": 3,
+                "rate": 4.5
+              }
+            ],
+            "5": [
+              {
+                "finish": 1,
+                "points": 11,
+                "rate": 10.5
+              },
+              {
+                "finish": 2,
+                "points": 9,
+                "rate": 9.5
+              },
+              {
+                "finish": 3,
+                "points": 7,
+                "rate": 8.5
+              },
+              {
+                "finish": 4,
+                "points": 6,
+                "rate": 8.0
+              },
+              {
+                "finish": 5,
+                "points": 4,
+                "rate": 7.0
+              },
+              {
+                "finish": 6,
+                "points": 3,
+                "rate": 6.5
+              }
+            ],
+            "6": [
+              {
+                "finish": 1,
+                "points": 11,
+                "rate": 9.0
+              },
+              {
+                "finish": 2,
+                "points": 9,
+                "rate": 8.0
+              },
+              {
+                "finish": 3,
+                "points": 7,
+                "rate": 7.0
+              },
+              {
+                "finish": 4,
+                "points": 6,
+                "rate": 6.5
+              },
+              {
+                "finish": 5,
+                "points": 4,
+                "rate": 5.5
+              },
+              {
+                "finish": 6,
+                "points": 3,
+                "rate": 5.0
+              }
+            ]
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選特選。このレースだけを足した得点率"
+        },
+        "qualification_battle": {
+          "status": "derived",
+          "value": {
+            "stage": "予選の途中(目安)",
+            "border": 18,
+            "boats": {
+              "1": {
+                "rate": 9.0,
+                "rank": 6.0,
+                "races_left_today": [
+                  7,
+                  12
+                ],
+                "border_rate": 6.0,
+                "needed_points": 6,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計6点"
+              },
+              "2": {
+                "rate": 10.0,
+                "rank": 3.0,
+                "races_left_today": [
+                  3,
+                  12
+                ],
+                "border_rate": 6.0,
+                "needed_points": 8,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計8点"
+              },
+              "3": {
+                "rate": 6.5,
+                "rank": 15.0,
+                "races_left_today": [
+                  5,
+                  12
+                ],
+                "border_rate": 6.0,
+                "needed_points": 11,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計11点"
+              },
+              "4": {
+                "rate": 6.0,
+                "rank": 19.0,
+                "races_left_today": [
+                  2,
+                  12
+                ],
+                "border_rate": 6.0,
+                "needed_points": 12,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計12点"
+              },
+              "5": {
+                "rate": 10.0,
+                "rank": 4.0,
+                "races_left_today": [
+                  4,
+                  12
+                ],
+                "border_rate": 6.0,
+                "needed_points": 8,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計8点"
+              },
+              "6": {
+                "rate": 7.0,
+                "rank": 13.0,
+                "races_left_today": [
+                  6,
+                  12
+                ],
+                "border_rate": 6.0,
+                "needed_points": 11,
+                "label": "勝負駆け",
+                "condition": "今日の2走で合計11点"
+              }
+            }
+          },
+          "source": "https://omurakyotei.jp/yosou/point.php?day=20270101",
+          "collected_at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "detail": "1日目12レースまでの公式得点率から計算。種別 予選特選。18位を準優の線とみなす。線は他の選手の結果で動く"
         }
       },
       "attempts": [
@@ -23738,6 +27374,26 @@
             "pre_inspection_time": "verified",
             "motor_history": "verified"
           }
+        },
+        {
+          "at": "2027-01-01T14:32:27+09:00",
+          "phase": "morning",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "meeting_st": "verified",
+            "leg_evaluation": "verified",
+            "comments": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "motor_previous_evaluation": "verified",
+            "pre_inspection_time": "verified",
+            "motor_history": "verified"
+          }
         }
       ],
       "missing": [
@@ -23762,9 +27418,9 @@
         "exhibition_rating",
         "latest_comments"
       ],
-      "missing_rate": 0.5
+      "missing_rate": 0.4762
     }
   },
   "meeting_status": "held",
-  "updated_at": "2027-01-01T14:26:20+09:00"
+  "updated_at": "2027-01-01T14:32:27+09:00"
 }
