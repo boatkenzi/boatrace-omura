@@ -10,9 +10,9 @@ ROOT=Path(__file__).parent/'stats'/'ability'
 URL='https://www.boatrace.jp/static_extra/pc_static/download/data/kibetsu/fan{}.lzh'
 
 def periods(day):
-    """対象日に使える期を新しい順に2つ。公開前なら1つ前の期を使う。"""
+    """対象日に使える期を新しい順に2つ。芦屋・唐津の表示と同じく、1月1日と7月1日に切り替える。"""
     y,m=int(day[:4]),int(day[5:7]);out=[]
-    y,half=(y,10) if m>=11 else ((y,4) if m>=5 else (y-1,10))
+    y,half=(y,4) if m>=7 else (y-1,10)
     for _ in range(2):
         out.append(f'{y%100:02}{half:02}');y,half=(y,4) if half==10 else (y-1,10)
     return out

@@ -246,13 +246,14 @@ def race_weather(s):
     return w
 
 def points(s):
-    """得点率ランキング -> ({登録番号: 値}, 集計の時点)"""
+    """得点率ランキング -> ({登録番号: 値}, 集計の時点, (日目,レース) または None, 予選の最後 または None)"""
     t=find_table(s,'登録番号','得点率') if any('登録番号' in x.get_text() for x in s.find_all('table')) else find_table(s,'登番','得点率');out={}
     for r in rows_of(t):
         v=[compact(x.get_text()) for x in cells(r)]
-        if len(v)>=8 and re.fullmatch(r'\d{4}',v[1]): out[v[1]]={'rate':number(v[3],-20,20),'rank':number(v[0],1,99),'starts':number(v[4],0,30),'points':number(v[5],-99,300),'penalty':number(v[6],-99,99)}
+        if len(v)>=8 and re.fullmatch(r'\d{4}',v[1]): out[v[1]]={'rate':number(v[3],-20,20),'rank':number(v[0],1,99),'starts':number(v[4],0,30),'points':number(v[5],-99,300),'penalty':number(v[6],-99,99),'total':number(v[7],-99,300)}
     if not out: raise ValueError('得点率がない')
-    m=re.search(r'\d+日目\d+レースまで',compact(s.get_text()));return out,(m[0] if m else '時点不明')
+    x=compact(s.get_text());m=re.search(r'(\d+)日目(\d+)レースまで',x);e=re.search(r'予選は(\d+)日目(?:(\d+)R)?まで',x)
+    return out,(m[0] if m else '時点不明'),((int(m[1]),int(m[2])) if m else None),((int(e[1]),int(e[2] or 12)) if e else None)
 def engine_report(s):
     """エンジン通信簿 -> {登録番号: 評価}"""
     out={};x=clean(s.get_text(' '))

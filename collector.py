@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from itertools import permutations
 from pathlib import Path
 from urllib.parse import urlencode, urlparse, parse_qs
-import ability, extras, omura, stats
+import ability, extras, omura, scoring, stats
 
 JST=timezone(timedelta(hours=9))
 BASE='https://omurakyotei.jp/'
@@ -13,12 +13,13 @@ LANES=set(str(i) for i in range(1,7))
 COMBOS={'-'.join(x) for x in permutations('123456',3)}
 EARLY=('entry','racer_stats','motor_rate','comments','motor_history','motor_previous_evaluation','meeting_results','meeting_st','reporter_prediction','course_last10','course_stats','score_rate')
 LATER=('exhibition_st','entry_order','exhibition_time','lap_time','turn_time','straight_time','tilt','parts','exhibition_weather','start_exhibition_evaluation','odds','result','payout','race_weather')
-# 大村公式だけにある項目。芦屋の qualification_scenarios(得点率早見)は大村公式にない。
+# 大村公式だけにある項目
 VENUE_EARLY=('pre_inspection_time','leg_evaluation')
 NATIONAL_EARLY=('ability',)  # 全国公式の期別成績から入れる
+SCORE=('qualification_scenarios','qualification_battle')  # 公式の得点率から計算する
 VENUE_LATER=('scratched','expert_prediction','exhibition_rating','latest_comments')
 FREEZE={'comments','score_rate','leg_evaluation'}
-ALL=EARLY+LATER+extras.EXTRA+VENUE_EARLY+NATIONAL_EARLY+VENUE_LATER
+ALL=EARLY+LATER+extras.EXTRA+VENUE_EARLY+NATIONAL_EARLY+SCORE+VENUE_LATER
 # レース前に出る項目だけを集めるモード。prefetchは前日の先取りで、朝の値で更新できる。
 EARLY_PHASES=('prefetch','morning')
 OK=('verified','derived','backup')
@@ -295,6 +296,30 @@ def set_ability(f, index, phase):
     table,url,span=index;v={k:table.get(e['registration']) for k,e in entry.items()}
     field(f,'ability',v,url,phase,detail=f'全国公式のレーサー期別成績。算出期間 {span}。半年ごとの値で、最近の調子は反映しない',status='verified' if complete(v) else 'partial')
 
+def set_scores(doc, race, snap, src, phase):
+    """早見表と勝負駆け。対象レースより前の得点率だけを使い、レース後は上書きしない。"""
+    f=doc['races'][str(race)]['fields'];url=local_url('yosou/point.php',doc['date'])
+    try:
+        if not snap: raise ValueError('得点率ランキング未取得')
+        points,label,asof,last=snap
+        if not asof or not last: raise ValueError('集計時点または予選の最終日が読めない')
+        api=src['open_api']['programs']['stadiums']['24']['races'];day=int(api[str(race)]['day_number'])
+        entries={int(n):{k:e['registration'] for k,e in x['fields']['entry']['value'].items()} for n,x in doc['races'].items() if (x['fields'].get('entry') or {}).get('value')}
+        if len(entries)!=len(api): raise ValueError('当日の全レースの出走表がそろっていない')
+        titles={int(n):compact(x.get('subtitle')) for n,x in api.items()}
+        scen,battle,sure=scoring.race_fields(day,race,entries,titles,points,asof,last)
+    except Exception as e:
+        why=f'{type(e).__name__}: {e}' if not isinstance(e,ValueError) else str(e)
+        failure(f,SCORE,url,phase,why);return
+    note=f'{label}の公式得点率から計算。種別 {titles[race]}'+('' if sure else '(点数表が未確認のため予選の点で計算)')
+    state='derived' if sure else 'partial'
+    field(f,'qualification_scenarios',scen,url,phase,detail=note+'。このレースだけを足した得点率',status=state)
+    field(f,'qualification_battle',battle,url,phase,detail=note+'。18位を準優の線とみなす。線は他の選手の結果で動く',status=state)
+
+def tally(rec):
+    rec['missing']=[k for k in ALL if rec['fields'].get(k,{}).get('status') not in OK]
+    rec['missing_rate']=round(len(rec['missing'])/len(ALL),4)
+
 def unfinished(doc, race):
     f=(doc['races'].get(str(race)) or {}).get('fields',{})
     return any((f.get(n) or {}).get('value') is None for n in ('result','payout'))
@@ -362,10 +387,17 @@ def main():
             try: extras.apply(rec['fields'],race,a.phase,src,venue,history,a.date,field)
             except Exception as e: print(f'{race}R 追加項目: {str(e)[:180]}')
             rec['attempts'].append({'at':now(),'phase':a.phase,'statuses':{k:v['status'] for k,v in new.items()}})
-            rec['missing']=[k for k in ALL if rec['fields'].get(k,{}).get('status') not in OK]
-            rec['missing_rate']=round(len(rec['missing'])/len(ALL),4)
+            tally(rec)
             print(f'{race}R: {len(ALL)-len(rec["missing"])}/{len(ALL)} verified; missing/partial: {", ".join(rec["missing"])}',flush=True)
             doc['updated_at']=now();tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(doc,ensure_ascii=False,indent=2));tmp.replace(path)
+        # 得点率早見と勝負駆けは、当日の全レースの出走表がそろってから計算する。
+        if a.phase in EARLY_PHASES+('live',):
+            snap=daily['points']
+            if a.phase=='live':
+                try: snap=fetch(page,local_url('yosou/point.php',a.date),omura.points)
+                except Exception as e: print('得点率の取得失敗:',str(e)[:120])
+            for race in races: set_scores(doc,race,snap,src,a.phase);tally(doc['races'][str(race)])
+            tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(doc,ensure_ascii=False,indent=2));tmp.replace(path)
         browser.close()
     print(path)
 

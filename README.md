@@ -11,7 +11,8 @@
 
 ## 項目
 
-- 芦屋と同じ項目のうち、大村公式にあるもの。芦屋の `qualification_scenarios`（得点率早見）は大村公式にない。
+- 芦屋と同じ項目のうち、大村公式にあるもの。
+- `qualification_scenarios` 得点率早見と `qualification_battle` 勝負駆けは、大村公式の得点率ランキングから自作計算する（公式の早見表はない）。準優の線は18位とみなす。予選の最終日より前は目安。`live` で動かすと、その時点の得点率で計算し直す。点数表は2026-12-31の全結果と公式得点で確認した値で、知らない種別のレースは `partial` にする。
 - `ability` 能力指数は、全国公式のレーサー期別成績から入れる（半年ごとの値。`index` が今期、`previous_index` が前期）。芦屋にある枠の相性とスタート力のバーはない。
 - 大村だけの項目: `scratched` 欠場の艇番（空なら欠場なし）、`leg_evaluation` 出足・伸び足・回り足とモーター評価、`pre_inspection_time` 前検タイム、`expert_prediction` 記者の直前予想、`exhibition_rating` 展示評価、`latest_comments` 当日コメント。
 - `course_stats` は、その艇番と同じコースの成績だけ（公式にそれしか載っていない）。
@@ -29,6 +30,6 @@
 
 ## 主なファイル
 
-- `omura.py` 大村公式ページの読み取り / `collector.py` 収集の本体 / `extras.py` 追加項目 / `stats.py` 統計 / `ability.py` 能力指数
+- `omura.py` 大村公式ページの読み取り / `collector.py` 収集の本体 / `extras.py` 追加項目 / `stats.py` 統計 / `ability.py` 能力指数 / `scoring.py` 得点率早見と勝負駆け
 
 的中を保証するものではない。

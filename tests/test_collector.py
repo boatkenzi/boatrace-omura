@@ -153,8 +153,8 @@ class OmuraPageTests(unittest.TestCase):
         self.assertEqual((e['4352'],e['3473']['rating']),({'motor_no':30,'rating':7,'previous_rating':6},5))
         m=omura.motor_detail(omura.soup('<p>2027.1.1 先の節</p><p>成績：</p><p>選手：</p><p>2026.12.24 年末感謝競走</p><table><tr><td>成績： 31211321①</td></tr><tr><td>選手： 長谷川晴哉</td></tr></table><p>2026.12.15 SG第41回グランプリ</p><p>成績：</p><p>選手：</p><p>2026.12.3 銀行杯</p><p>成績： 46235642</p><p>選手： 松田竜馬</p>'),'2027-01-01')
         self.assertEqual([(x['from'],x['racer'],x['results']) for x in m],[('2026-12-24','長谷川晴哉','31211321[1]'),('2026-12-03','松田竜馬','46235642')])
-        h='<h1>1日目12レースまで</h1><table><tr><th>順位</th><th>登録番号</th><th>選手</th><th>得点率</th><th>出走回数</th><th>得点</th><th>減点</th><th>得点計</th></tr><tr><td>1</td><td>4315</td><td>山崎昂介</td><td>10.00</td><td>2</td><td>20</td><td>0</td><td>20</td></tr></table>'
-        self.assertEqual(omura.points(omura.soup(h))[0]['4315']['rate'],10.0);self.assertIn('12レースまで',omura.points(omura.soup(h))[1])
+        h='<h1>1日目12レースまで</h1><p>※予選は４日目１１Rまでです。</p><table><tr><th>順位</th><th>登録番号</th><th>選手</th><th>得点率</th><th>出走回数</th><th>得点</th><th>減点</th><th>得点計</th></tr><tr><td>1</td><td>4315</td><td>山崎昂介</td><td>10.00</td><td>2</td><td>20</td><td>0</td><td>20</td></tr></table>'
+        self.assertEqual(omura.points(omura.soup(h))[0]['4315']['rate'],10.0);self.assertEqual(omura.points(omura.soup(h))[1:],('1日目12レースまで',(1,12),(4,11)))
         t='<table><tr><th>順位</th><th>登番</th><th>選手名</th><th>前検タイム</th></tr><tr><td>1</td><td>4497</td><td>桑原悠</td><td>6.75</td><td>68</td><td>31.3%</td></tr></table>'
         self.assertEqual(omura.pre_inspection(omura.soup(t))['4497'],{'time':6.75,'motor_no':68.0})
 
@@ -165,7 +165,7 @@ class AbilityTests(unittest.TestCase):
         return b'\r\n'.join(one(i) for i in range(1200))
     def test_periods(self):
         import ability
-        self.assertEqual([ability.periods(d) for d in ('2027-01-01','2027-04-30','2027-05-01','2027-11-02')],[['2610','2604'],['2610','2604'],['2704','2610'],['2710','2704']])
+        self.assertEqual([ability.periods(d) for d in ('2027-01-01','2027-04-30','2027-05-01','2027-11-02')],[['2610','2604'],['2610','2604'],['2610','2604'],['2704','2610']])
     def test_load_fallback_and_cache(self):
         import ability,tempfile
         from unittest import mock
@@ -173,13 +173,38 @@ class AbilityTests(unittest.TestCase):
             if '2704' in u: raise ValueError('HTTP 404')
             return self.raw()
         with tempfile.TemporaryDirectory() as d, mock.patch.object(ability,'unpack',side_effect=lambda x:x):
-            t,url,span=ability.load('2027-05-03',get,d);self.assertEqual(t['3005'],{'index':75.12,'previous_index':74.0});self.assertIn('2610',url);self.assertEqual(span,'20260501〜20261031')
+            t,url,span=ability.load('2027-07-03',get,d);self.assertEqual(t['3005'],{'index':75.12,'previous_index':74.0});self.assertIn('2610',url);self.assertEqual(span,'20260501〜20261031')
             self.assertEqual(ability.load('2027-01-01',None,d)[0]['3005']['index'],75.12)
         with self.assertRaises(ValueError): ability.parse(self.raw(end='20260430'),'2610')
     def test_field_and_rank(self):
         import collector as c,extras
         f={'entry':{'value':{k:{'registration':str(3000+int(k))} for k in '123456'}}};t={str(3000+i):{'index':50.0+i,'previous_index':None} for i in range(1,6)}
         c.set_ability(f,(t,'u','s'),'morning');self.assertEqual((f['ability']['status'],f['ability']['value']['6']),('partial',None));self.assertEqual(extras.field_ranks(f)['ability'],{'5':1,'4':2,'3':3,'2':4,'1':5})
+
+class ScoringTests(unittest.TestCase):
+    def setUp(self):
+        self.p={str(100+i):{'rate':10.0-i*0.25,'rank':i,'starts':2,'total':20-i*0.5} for i in range(1,31)}
+        self.p['900']={'rate':5.0,'rank':31,'starts':4,'total':20};self.p['901']={'rate':9.0,'rank':4,'starts':5,'total':45};self.p['902']={'rate':1.0,'rank':40,'starts':5,'total':5}
+        self.e={1:dict(zip('123456',('900','901','902','101','102','103'))),5:dict(zip('123456',('104','105','106','107','108','101')))};self.t={1:'予選',5:'予選特選'}
+    def run_it(self,day=4,race=1,asof=(3,12)):
+        import scoring
+        return scoring.race_fields(day,race,self.e,self.t,self.p,asof,(4,11))
+    def test_points_match_official_first_day(self):
+        import scoring
+        g=lambda t,i:scoring.POINTS[t][i-1]
+        for a,b,total in ((('予選',1),('予選特選',6),13),(('予選',5),('予選特選',1),13),(('予選',2),('予選特選',2),17),(('予選',4),('予選特選',4),10),(('予選',4),('予選特選',5),8),(('予選',3),('発祥地選抜',3),15),(('予選',1),('発祥地選抜',4),18),(('予選',4),('発祥地選抜',5),11),(('予選',2),('発祥地選抜',1),20),(('予選',2),('発祥地選抜',2),18)): self.assertEqual(g(*a)+g(*b),total)
+    def test_battle(self):
+        s,b,sure=self.run_it();x=b['boats'];line=x['1']['border_rate'];self.assertEqual(line,sorted((v['rate'] for v in self.p.values()),reverse=True)[17]);self.assertTrue(sure)
+        self.assertEqual(s['1'][0],{'finish':1,'points':10,'rate':6.0});self.assertEqual(b['stage'],'予選最終日')
+        import math
+        need=math.ceil(line*5-20);self.assertEqual(x['1']['needed_points'],need);self.assertEqual(x['1']['condition'],f"{max(i for i,p in enumerate((10,8,6,4,2,1),1) if p>=need)}着以内")
+        self.assertEqual((x['2']['label'],x['3']['label']),('安全圏','届かない'));self.assertEqual(x['4']['races_left_today'],[1,5])
+    def test_no_lookahead_and_final(self):
+        with self.assertRaises(ValueError): self.run_it(asof=(4,1))
+        with self.assertRaises(ValueError): self.run_it(day=5)
+        self.assertIn('目安',self.run_it(day=3,asof=(2,12))[1]['stage'])
+    def test_unknown_title(self):
+        self.t[1]='謎の選抜';self.assertFalse(self.run_it()[2])
 
 class FakePage:
     """URLに応じてテスト用ページを返す。"""
