@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from itertools import permutations
 from pathlib import Path
 from urllib.parse import urlencode, urlparse, parse_qs
-import ability, extras, omura, scoring, stats
+import ability, extras, omura, scoring, stats, wind
 
 JST=timezone(timedelta(hours=9))
 BASE='https://omurakyotei.jp/'
@@ -16,10 +16,11 @@ LATER=('exhibition_st','entry_order','exhibition_time','lap_time','turn_time','s
 # 大村公式だけにある項目
 VENUE_EARLY=('pre_inspection_time','leg_evaluation')
 NATIONAL_EARLY=('ability',)  # 全国公式の期別成績から入れる
+WIND=('venue_wind_stats','wind_match')  # 風と波ごとの大村の傾向。wind_matchは展示の風と突き合わせた結果
 SCORE=('qualification_scenarios','qualification_battle')  # 公式の得点率から計算する
 VENUE_LATER=('scratched','expert_prediction','exhibition_rating','latest_comments')
 FREEZE={'comments','score_rate','leg_evaluation'}
-ALL=EARLY+LATER+extras.EXTRA+VENUE_EARLY+NATIONAL_EARLY+SCORE+VENUE_LATER
+ALL=EARLY+LATER+extras.EXTRA+VENUE_EARLY+NATIONAL_EARLY+SCORE+WIND+VENUE_LATER
 # レース前に出る項目だけを集めるモード。prefetchは前日の先取りで、朝の値で更新できる。
 EARLY_PHASES=('prefetch','morning')
 OK=('verified','derived','backup')
@@ -316,6 +317,21 @@ def set_scores(doc, race, snap, src, phase):
     field(f,'qualification_scenarios',scen,url,phase,detail=note+'。このレースだけを足した得点率',status=state)
     field(f,'qualification_battle',battle,url,phase,detail=note+'。18位を準優の線とみなす。線は他の選手の結果で動く',status=state)
 
+def results_with_weather(day):
+    """競走成績を1回だけ取り、風と波も一緒に保存する。"""
+    text=stats.download('K',day)
+    try: wind.add(text,day)
+    except Exception as e: print('風と波の保存失敗:',day,str(e)[:100])
+    return text
+
+def set_wind(f, table, phase):
+    if not table: failure(f,WIND,stats.OD2,phase,'風と波の記録がない');return
+    field(f,'venue_wind_stats',table,stats.OD2,phase,detail='公式競走成績から自作集計。対象日より前の過去365日。風と波は各レースの公式記録',status='derived')
+    w=f.get('exhibition_weather') or {}
+    if not w.get('value'): failure(f,['wind_match'],stats.OD2,phase,'展示前のため未確定');return
+    try: field(f,'wind_match',wind.match(table,w['value']),stats.OD2,phase,detail='展示時の風(レース中の風ではない)に合う過去の傾向。course1_range は1コース1着率の95%区間',status='derived')
+    except (ValueError,KeyError) as e: failure(f,['wind_match'],stats.OD2,phase,e)
+
 def tally(rec):
     rec['missing']=[k for k in ALL if rec['fields'].get(k,{}).get('status') not in OK]
     rec['missing_rate']=round(len(rec['missing'])/len(ALL),4)
@@ -348,8 +364,11 @@ def main():
             except Exception as e: print('先取り: 大村公式に翌日分がまだないため保存しない',str(e)[:100]);browser.close();return
         # 追加項目の元データは1回だけ用意する。失敗しても本体の収集は続ける。
         history=[];venue=None;src={'program':None,'fixed':{},'open_api':None}
-        try: history=stats.update(datetime.now(JST).date().isoformat());venue=stats.venue_stats(history,a.date)
+        try: history=stats.update(datetime.now(JST).date().isoformat(),fetch=results_with_weather);venue=stats.venue_stats(history,a.date)
         except Exception as e: print('統計更新失敗:',str(e)[:200])
+        breeze=None
+        try: breeze=wind.table(history,wind.load(),a.date)
+        except Exception as e: print('風の傾向の計算失敗:',str(e)[:200])
         try: src=extras.load_sources(a.date)
         except Exception as e: print('追加データ取得失敗:',str(e)[:200])
         index=None
@@ -384,6 +403,7 @@ def main():
                     if filled: print(f'{race}R Open APIで補完:',', '.join(filled))
             except Exception as e: print(f'{race}R 展示の予備: {str(e)[:180]}')
             set_ability(rec['fields'],index,a.phase)
+            set_wind(rec['fields'],breeze,a.phase)
             try: extras.apply(rec['fields'],race,a.phase,src,venue,history,a.date,field)
             except Exception as e: print(f'{race}R 追加項目: {str(e)[:180]}')
             rec['attempts'].append({'at':now(),'phase':a.phase,'statuses':{k:v['status'] for k,v in new.items()}})

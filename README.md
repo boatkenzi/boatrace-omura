@@ -18,6 +18,7 @@
 - `course_stats` は、その艇番と同じコースの成績だけ（公式にそれしか載っていない）。
 - `racer_stats` の平均STだけは Open API（非公式）の値。大村公式に全国の平均STがないため。
 - 前日予想の買い目は画像なので保存できない。本命度・イン逃げ率・進入枠なり率・印は保存する。
+- `venue_wind_stats` 風向き・風速・波高ごとのコース別1着率と決まり手、`wind_match` 展示の風に合う傾向。`stats/omura_weather.csv` に各レースの公式の風と波を残す。件数が150に満たない条件は広い条件で見る。
 - `odds_before` 締切前オッズは、手動で取ったレースだけに入り、項目数には数えない。
 
 ## 保存と照合
@@ -30,6 +31,6 @@
 
 ## 主なファイル
 
-- `omura.py` 大村公式ページの読み取り / `collector.py` 収集の本体 / `extras.py` 追加項目 / `stats.py` 統計 / `ability.py` 能力指数 / `scoring.py` 得点率早見と勝負駆け
+- `omura.py` 大村公式ページの読み取り / `collector.py` 収集の本体 / `extras.py` 追加項目 / `stats.py` 統計 / `ability.py` 能力指数 / `scoring.py` 得点率早見と勝負駆け / `wind.py` 風と波ごとの傾向
 
 的中を保証するものではない。

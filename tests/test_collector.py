@@ -207,6 +207,24 @@ class ScoringTests(unittest.TestCase):
     def test_unknown_title(self):
         self.t[1]='謎の選抜';self.assertFalse(self.run_it()[2])
 
+class WindTests(unittest.TestCase):
+    T="24KBGN\n   1R       予選　　　　                 H1800m  曇り  風  北東　 4m  波　  3cm\n  10R       Ｓ戦一般戦　                 H1800m  晴　  風  無風　 0m  波　  1cm\n24KEND"
+    def test_parse_and_save(self):
+        import tempfile,wind
+        self.assertEqual(wind.parse(self.T,'2026-12-31'),[['2026-12-31','1','曇り','北東','4','3'],['2026-12-31','10','晴','無風','0','1']])
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/'w.csv';wind.add(self.T,'2026-12-31',p);wind.add('24KBGN\n24KEND','2026-12-31',p);wind.add(self.T,'2026-12-31',p);self.assertEqual(len(wind.load(p)),2)
+    def test_match_falls_back_and_ignores_future(self):
+        import wind
+        from unittest import mock
+        patch=mock.patch.object(wind,'MIN',60);patch.start();self.addCleanup(patch.stop)
+        row=lambda d,r,w:[d,'24',str(r),'逃げ' if w==1 else '差し']+[f'{4000+c}:{1 if c==w else 2}:0.10' for c in range(1,7)]
+        H=[row('2026-12-01',i,1 if i%2 else 2) for i in range(1,101)]+[row('2027-01-01',1,6)];W=[['2026-12-01',str(i),'晴','北' if i<=70 else '西','6' if i<=10 else '1','3'] for i in range(1,101)]+[['2027-01-01','1','晴','北','6','3']]
+        t=wind.table(H,W,'2027-01-01');self.assertEqual((t['全体']['races'],t['風向き:向い風']['races'],t['全体']['win_rates']['1']),(100,70,50.0))
+        m=wind.match(t,{'direction':'北東(向い風)','wind':'6M'});self.assertEqual((m['condition'],m['races'],m['verdict']),('風向き:向い風',70,'全体と変わらない'))
+        self.assertEqual(wind.match(t,{'direction':'南西(追い風)','wind':'1M'})['condition'],'全体');self.assertEqual(wind.read_exhibition({'direction':'','wind':'0M'}),('無風',0))
+        with self.assertRaises(ValueError): wind.match(t,{'direction':'?','wind':'3M'})
+
 class FakePage:
     """URLに応じてテスト用ページを返す。"""
     def goto(self,url,**k): self.url=url
